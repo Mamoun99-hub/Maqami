@@ -1,4 +1,4 @@
-const V="maqami-v2",SHELL=["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-180.png"];
+const V="maqami-v3",SHELL=["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-180.png"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 async function rangeRes(req,res){const buf=await res.arrayBuffer(),m=/bytes=(\d+)-(\d*)/.exec(req.headers.get("range")),s=+m[1],e=m[2]?+m[2]:buf.byteLength-1;
