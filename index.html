@@ -1082,7 +1082,7 @@ function render0(){
  if(S.seg==="scale"||S.seg==="sing"){
   body=`<div class="st">${m.nt.map((x,i)=>`<div class="nw" style="margin-bottom:${i*24}px">${i===spl(m)?`<small class="hs">★ ${t("hass")}</small>`:""}<div class="n" id="n${i}" onclick="playNote(${i})">${nm(x)}</div><small>${i<m.iv.length?IV(m.iv[i]):""}</small></div>`).join("")}</div>
   ${brackets(m)}`+(S.seg==="sing"?`<div id="sgbox"></div>`:`${playBtns(m)}`+infoCard(m)+`<p class="note">${t("tap")}<br>${t("sym")}<br>${t("leg2")}</p>`);
- }else if(S.seg==="qz"){body=`<div class="grid" style="grid-template-columns:1fr"><div class="card mc" onclick="S.seg='qs';render()"><b>🎵 ${t("qs")}</b></div><div class="card mc" onclick="S.seg='qc';render()"><b>🎧 ${t("qc")}</b></div><div class="card mc" onclick="S.seg='ql';render()"><b>🎼 ${t("ql")}</b></div></div>`}
+ }else if(S.seg==="qz"){body=`<div class="grid" style="grid-template-columns:1fr"><div class="card mc" onclick="S.seg='qs';render()"><b>🎵 ${t("qs")}</b></div><div class="card mc" onclick="S.seg='qc';render()"><b>🎧 ${t("qc")}</b></div></div>`}
  else if(S.seg==="qs"){body=`<button class="back" onclick="S.seg='qz';render()">${t("back")}</button><div id="qa"></div>`;setTimeout(()=>startQ("s"),0);}
  else if(S.seg==="listen"){
   const cl=clips(m),nb=m.clips.length;
