@@ -9,7 +9,6 @@ window.MQ_CLIPS=[
   {maqam:"Hijaz", t:"توزيع حجاز: البردى · Hijaz arrangement: Al-Burdah", file:"c_hijaz_tawzee_alburdi.mp3", k:"sol"},
   {maqam:"Hijaz", t:"توزيع حجاز: الله الله · Hijaz arrangement: Allah Allah", file:"c_hijaz_tawzee_allah_allah.mp3", k:"sol"},
   {maqam:"Nahawand", t:"سورة العلق · Surah Al-Alaq", file:"c_nahawand_alaq.mp3"},
-  {maqam:"Kurd", t:"قراءة على الكرد · Kurd recitation", file:"c_kurd_recitation.m4a"},
   {maqam:"Ajam", t:"توزيع عجم: بالله غرد · Ajam arrangement: Billah Gharrid", file:"c_ajam_tawzee_billah_ghard.mp3", k:"sol"},
   {maqam:"Bayati", t:"توزيع بياتي: مولاي · Bayati arrangement: Mawlay", file:"c_bayati_tawzee_mawlay.mp3", k:"sol"},
   {maqam:"Hijaz", t:"أذان على مقام الحجاز · Adhan in Hijaz", file:"c_hijaz_adhan.m4a"},
