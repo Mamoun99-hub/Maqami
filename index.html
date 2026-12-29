@@ -38,6 +38,7 @@ h1{font-size:30px;margin:6px 0 2px;color:var(--gold);text-align:center}
 .seg button{flex:1 1 45%;font-size:14px}
 .st{direction:ltr;display:flex;align-items:flex-end;gap:3px;min-height:260px;margin:18px -8px 8px;padding-bottom:6px;border-bottom:1px solid var(--bd)}
 .nw{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center}
+.nc{position:relative;width:100%}.nw small.iv{position:absolute;bottom:100%;left:calc(100% - 8px);transform:translateX(-50%);margin:0;min-height:0;font-size:12px;font-weight:bold;line-height:1;white-space:nowrap;pointer-events:none;z-index:2}
 .nw small{font-size:12px;color:var(--gold);margin-top:3px;min-height:15px;font-family:sans-serif}
 .ir{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px solid var(--bd);font-size:15px}.ir span{color:var(--mu);flex:none}.ir b{text-align:end;font-weight:normal}
 .n{cursor:pointer;width:100%;aspect-ratio:1;border-radius:50%;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 32% 26%,var(--card),var(--bg) 90%);border:2px solid var(--gold);color:var(--tx);font-weight:bold;font-size:clamp(11px,3.8vw,17px);box-shadow:0 5px 14px rgba(0,0,0,.38),inset 0 0 0 3px var(--card),inset 0 0 0 4px var(--gold);transition:.2s;user-select:none}
@@ -92,7 +93,7 @@ html[lang=en] .ttl{font-family:Cinzel,Georgia,serif;font-size:clamp(44px,15vw,68
 .dv{align-self:stretch;border-left:2px dashed var(--gold);margin:0 1px;opacity:.85}
 .br{direction:ltr;display:flex;gap:6px;margin:6px 0 4px;font-size:13px;text-align:center}
 .b1{border-top:3px solid var(--ac);color:var(--ac);padding-top:3px}.b2{border-top:3px solid var(--gold);color:var(--gold);padding-top:3px}
-.nw small.hs{margin:0 0 4px;font-size:11px;min-height:0;white-space:nowrap}
+.nw small.hs{transform:translateX(-32%);margin:0 0 4px;font-size:11px;min-height:0;white-space:nowrap}
 .tp{display:flex;align-items:center;gap:12px;margin:10px 0;color:var(--mu)}.tp input{flex:1;width:auto;margin:0;padding:0;border:0;background:none}.tp b{font-family:sans-serif;color:var(--gold);min-width:42px;direction:ltr}
 .mkb{display:none;background:var(--gold);color:#10261f;border-radius:12px;padding:8px 12px;margin-bottom:8px;text-align:center;font-weight:bold}.mkb.on{display:block}
 .wv{position:relative}.wv u.tk{position:absolute;top:0;bottom:0;width:3px;background:var(--gold);text-decoration:none}
@@ -1080,7 +1081,7 @@ function render0(){
  const m=P(),par=MAIN[S.i];
  let body="";
  if(S.seg==="scale"||S.seg==="sing"){
-  body=`<div class="st">${m.nt.map((x,i)=>`<div class="nw" style="margin-bottom:${i*24}px">${i===spl(m)?`<small class="hs">★ ${t("hass")}</small>`:""}<div class="n" id="n${i}" onclick="playNote(${i})">${nm(x)}</div><small>${i<m.iv.length?IV(m.iv[i]):""}</small></div>`).join("")}</div>
+  body=`<div class="st">${m.nt.map((x,i)=>`<div class="nw" style="margin-bottom:${i*24}px">${i===spl(m)?`<small class="hs">★ ${t("hass")}</small>`:""}<div class="nc"><div class="n" id="n${i}" onclick="playNote(${i})">${nm(x)}</div>${i<m.iv.length?`<small class="iv">${IV(m.iv[i])}</small>`:""}</div></div>`).join("")}</div>
   ${brackets(m)}`+(S.seg==="sing"?`<div id="sgbox"></div>`:`${playBtns(m)}`+infoCard(m)+`<p class="note">${t("tap")}<br>${t("sym")}<br>${t("leg2")}</p>`);
  }else if(S.seg==="qz"){body=`<div class="grid" style="grid-template-columns:1fr"><div class="card mc" onclick="S.seg='qs';render()"><b>🎵 ${t("qs")}</b></div><div class="card mc" onclick="S.seg='qc';render()"><b>🎧 ${t("qc")}</b></div></div>`}
  else if(S.seg==="qs"){body=`<button class="back" onclick="S.seg='qz';render()">${t("back")}</button><div id="qa"></div>`;setTimeout(()=>startQ("s"),0);}
