@@ -396,9 +396,9 @@ mk("الكرد","Kurd",4,[2,4,4,4,2,4,4],["ري","مي♭","فا","صول","لا
  mk("اللامي","Lami",4,[2,4,4,2,4,4,4],["ري","مي♭","فا","صول","لا♭","سي♭","دو","ري"],{j:["كرد ري + كرد صول","Kurd on Re + Kurd on Sol"],q:"ري",d:["كرد في البداية وكرد آخر عند الصول.","Kurd at the start and another Kurd from Sol."]})])
 ];
 MAIN.push(mk("النكريز","Nikriz",0,[4,2,6,2,4,2,4],["دو","ري","مي♭","فا♯","صول","لا","سي♭","دو"],
- {j:["نكريز دو (5 نغمات) + نهاوند صول","Nikriz on Do (5 notes) + Nahawand on Sol"],q:"دو",g:"صول",d:["يتميّز ببعد ونصف بين الدرجة الثالثة والرابعة، وجنسه من خمس نغمات. (معلومات من خارج ملفك، فراجعها)","Marked by a one-and-a-half step between the 3rd and 4th notes, with a five-note genus. (Not from your notes — please review)"]},[
- mk("نوا أثر","Nawa Athar",0,[4,2,6,2,2,6,2],["دو","ري","مي♭","فا♯","صول","لا♭","سي","دو"],{j:["جنس نوا أثر (5 نغمات)","Nawa Athar genus (5 notes)"],q:"دو",d:["من فروع النكريز. (من خارج الملف، فراجعه)","A branch of the Nikriz family. (Not from your notes — please review)"]}),
- mk("أثر كرد","Athar Kurd",0,[4,2,6,2,2,4,4],["دو","ري","مي♭","فا♯","صول","لا♭","سي♭","دو"],{j:["نوا أثر + كرد","Nawa Athar + Kurd"],q:"دو",d:["من فروع النكريز. (من خارج الملف، فراجعه)","A branch of the Nikriz family. (Not from your notes — please review)"]})]));
+ {j:["نكريز دو (5 نغمات) + نهاوند صول","Nikriz on Do (5 notes) + Nahawand on Sol"],q:"دو",g:"صول",d:["يتميّز ببعد ونصف بين الدرجة الثالثة والرابعة، وجنسه من خمس نغمات.","Marked by a one-and-a-half step between the 3rd and 4th notes, with a five-note genus."]},[
+ mk("نوا أثر","Nawa Athar",0,[4,2,6,2,2,6,2],["دو","ري","مي♭","فا♯","صول","لا♭","سي","دو"],{j:["جنس نوا أثر (5 نغمات)","Nawa Athar genus (5 notes)"],q:"دو",d:["من فروع النكريز.","A branch of the Nikriz family."]}),
+ mk("أثر كرد","Athar Kurd",0,[4,2,6,2,2,4,4],["دو","ري","مي♭","فا♯","صول","لا♭","سي♭","دو"],{j:["نوا أثر + كرد","Nawa Athar + Kurd"],q:"دو",d:["من فروع النكريز.","A branch of the Nikriz family."]})]));
 const ORDER=["Ajam","Kurd","Nahawand","Hijaz","Bayati","Rast","Sikah","Saba","Nikriz"];
 MAIN.sort((a,b)=>ORDER.indexOf(a.en)-ORDER.indexOf(b.en));
 const BUILTIN={"Zanjaran": [{"t": "قراءة قرآنية · Quran recitation", "src": "a01.mp3"}], "Ushaq Masri": [{"t": "سورة الفاتحة · Al-Fatiha", "src": "a02.mp3"}], "Rast": [{"t": "سورة الفاتحة · Al-Fatiha", "src": "a03.mp3"}], "Lami": [{"t": "سورة الفاتحة · Al-Fatiha", "src": "a04.mp3"}, {"t": "العاديات ١–٩ · Al-Adiyat 1–9", "src": "a48.mp3"}]};
