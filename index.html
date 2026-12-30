@@ -121,6 +121,7 @@ html[lang=en] .ttl{font-family:Cinzel,Georgia,serif;font-size:clamp(44px,15vw,68
 .wk{position:absolute;top:0;bottom:0;background:#fbf6e6;border:1px solid #8a7a4a;border-radius:0 0 8px 8px;color:#222;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;font-size:12px;padding-bottom:6px;box-sizing:border-box;cursor:pointer}
 .wk em{font-style:normal;color:#9a7418;font-size:13px;font-weight:bold;position:absolute;top:70%;right:-6px;z-index:3}
 .bk{position:absolute;top:0;height:60%;background:#1b1b1b;border-radius:0 0 6px 6px;z-index:2;color:#fff;font-size:7.5px;display:flex;align-items:flex-end;justify-content:center;padding-bottom:4px;box-sizing:border-box;cursor:pointer}
+.pn *{touch-action:manipulation;-webkit-tap-highlight-color:transparent}.pnm{justify-content:center}.pn.l3{height:170px;margin-left:calc(50% - 50vw + 8px);margin-right:calc(50% - 50vw + 8px)}.pn.l3 .wk{font-size:10px;padding-bottom:4px}.pn.l3 .wk em{font-size:11px;right:-5px}.pn.l3 .wk sub{font-size:8px;opacity:.6}.pn.l3 .bk span{display:none}.sb.on{background:var(--gold);color:#10261f}.pn.q .wk.qk:after{content:"¼↓";position:absolute;top:6px;font-size:10px;color:#9a7418;font-weight:bold}.pn .bk span{line-height:1.15;text-align:center;font-size:8.5px}
 .wk.down,.bk.down{background:var(--gold);color:#10261f}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.chips button{font:inherit;font-size:13px;padding:6px 10px;border-radius:14px;border:1px solid var(--bd);background:transparent;color:var(--mu);cursor:pointer}.chips .on{background:var(--gold);color:#10261f;border-color:var(--gold)}
 .chips.tv button{flex:1;text-align:center;line-height:1.35}.chips.tv small{font-family:sans-serif}
@@ -982,20 +983,38 @@ Object.assign(T,{course:["الدورة التدريبية","Training course"],so
  wgtime:["⏱ اختر القيمة الزمنية لتسمع السلم الكبير بسرعتها","⏱ Pick a note value to hear the major scale at its speed"],tvround:["المستديرة","Whole"],tvhalf:["البيضاء","Half"],tvquarter:["السوداء","Quarter"],tveighth:["ذات السن (كروش)","Eighth"],beat:["زمن","beat"],
  wgstaff:["🎼 اختر المقام: السلم على المدرّج مع الأبعاد (اضغط على النغمة لتسمعها)","🎼 Pick a maqam: its scale on the staff with steps (tap a note to hear it)"]});
 const LW={0:["freq"],2:["piano"],3:["pianoiv"],4:["pianobn"],6:["times"],8:["staff"]};
-const KS=[0,2,4,5,7,9,11,12],WG={};
-function pianoHTML(o){const w=100/8;let h='<div class="pn">';
- KS.forEach((s,i)=>h+=`<div class="wk" data-s="${s}" style="left:${i*w}%;width:${w}%">${o.iv&&i<7?`<em>${o.iv[i]}</em>`:""}<span>${nm(["دو","ري","مي","فا","صول","لا","سي","دو"][i])}</span></div>`);
- [[0,1,"C♯/D♭"],[1,3,"D♯/E♭"],[3,6,"F♯/G♭"],[4,8,"G♯/A♭"],[5,10,"A♯/B♭"]].forEach(([i,s,n])=>h+=`<div class="bk" data-s="${s}" style="left:${(i+1)*w-w*.3}%;width:${w*.6}%">${o.bn?`<span>${n}</span>`:""}</div>`);
+const KS=[0,2,4,5,7,9,11,12],WG={},KW=[0,2,4,5,7,9,11];
+const PNN={ar:["دو","ري","مي","فا","صول","لا","سي"],fa:["دو","ر","می","فا","سل","لا","سی"],en:["C","D","E","F","G","A","B"],it:["Do","Re","Mi","Fa","Sol","La","Si"]};
+const PNL={ar:"عربي",fa:"فارسی",en:"English",it:"Italiano"};
+let PNM=(()=>{try{return localStorage.getItem("mq_pnm")||"ar"}catch(e){return"ar"}})();if(!PNN[PNM])PNM="ar";
+const pnLand=()=>{try{return matchMedia("(orientation:landscape)").matches&&innerWidth>=560&&innerHeight<=520}catch(e){return false}};
+function pnName(i,acc){const n=PNN[PNM];return n[i%7]}
+function pianoHTML(o){const oc=o.land?3:1,N=7*oc+1,w=100/N,off=o.land?-12:0;let h=`<div class="pn${o.land?" l3":""}" data-off="${off}">`;
+ for(let i=0;i<N;i++){const s=12*Math.floor(i/7)+(i%7===0&&i===7*oc?0:KW[i%7])+(i===7*oc?0:0);const sem=i===7*oc?12*oc:12*Math.floor(i/7)+KW[i%7];
+  h+=`<div class="wk${i<7*oc&&(i%7===2||i%7===6)?" qk":""}" data-s="${sem+off}" style="left:${i*w}%;width:${w}%">${o.iv&&i<N-1?`<em>${o.iv[i%7]}</em>`:""}<span>${pnName(i)}${o.land&&(i%7===0)?`<sub>${4+Math.floor(i/7)-1}</sub>`:""}</span></div>`}
+ for(let i=0;i<N-1;i++){if([0,1,3,4,5].includes(i%7)){const sem=12*Math.floor(i/7)+KW[i%7]+1,a=pnName(i),b=pnName(i+1);const sh=PNM==="ar"?"♯":"♯",fl="♭";
+  h+=`<div class="bk" data-s="${sem+off}" style="left:${(i+1)*w-w*.3}%;width:${w*.6}%">${o.bn?`<span>${a}${sh}<br>${b}${fl}</span>`:""}</div>`}}
  return h+"</div>"}
-function pianoWire(el){const ks=el.querySelectorAll(".wk");el.querySelector(".pn").addEventListener("pointerdown",e=>{const k=e.target.closest("[data-s]");if(!k)return;ring([261.63*Math.pow(2,+k.dataset.s/12)],0,1.4,()=>{});k.classList.add("down");setTimeout(()=>k.classList.remove("down"),260)});return ks}
-function playKeys(el,st){const ks=el.querySelectorAll(".wk"),up=KS.map(s=>261.63*Math.pow(2,s/12)),ix=[...up.keys(),...[...up.keys()].reverse()],fr=ix.map(i=>up[i]);
+function pianoWire(el){const ks=el.querySelectorAll(".wk"),pn=el.querySelector(".pn"),T={};let lt=0;
+ pn.addEventListener("pointerdown",e=>{const k=e.target.closest("[data-s]");if(!k)return;e.preventDefault();ring([261.63*Math.pow(2,(+k.dataset.s-(window.PQ&&k.classList.contains("qk")?.5:0))/12)],0,1.4,()=>{});k.classList.add("down");clearTimeout(T[k.dataset.s]);T[k.dataset.s]=setTimeout(()=>k.classList.remove("down"),260)});
+ pn.addEventListener("touchend",e=>{const n=Date.now();if(n-lt<450)e.preventDefault();lt=n},{passive:false});
+ pn.addEventListener("dblclick",e=>e.preventDefault());pn.addEventListener("gesturestart",e=>e.preventDefault());
+ const q=document.createElement("button");q.className="sb pq"+(window.PQ?" on":"");q.textContent=L==="ar"?"ربع تون: المي والسي ♭":"Quarter-tone: E and B ♭";
+ q.onclick=()=>{window.PQ=!window.PQ;document.querySelectorAll(".pq").forEach(x=>x.classList.toggle("on",!!window.PQ));document.querySelectorAll(".pn").forEach(x=>x.classList.toggle("q",!!window.PQ))};
+ pn.after(q);pn.classList.toggle("q",!!window.PQ);
+ return ks}
+function pnBar(el,re){const d=document.createElement("div");d.className="chips pnm";d.innerHTML=Object.keys(PNL).map(k=>`<button data-k="${k}" class="${k===PNM?"on":""}">${PNL[k]}</button>`).join("");
+ d.querySelectorAll("button").forEach(b=>b.onclick=()=>{PNM=b.dataset.k;try{localStorage.setItem("mq_pnm",PNM)}catch(e){}document.querySelectorAll(".wg[data-w^=piano]").forEach(x=>{const f=WG[x.dataset.w];if(f)f(x)})});
+ el.insertBefore(d,el.querySelector(".pn"))}
+function playKeys(el,st){const ks=el.querySelectorAll(".wk"),o0=ks.length>9?7:0,up=KS.map(s=>261.63*Math.pow(2,s/12)),ix=[...up.keys(),...[...up.keys()].reverse()],fr=ix.map(i=>up[i]);
  (window.HW||[]).forEach(clearTimeout);window.HW=[];ks.forEach(k=>k.classList.remove("down"));
  go(fr,st,Math.min(3,st*1.4),()=>{});
- fr.forEach((_,i)=>HW.push(setTimeout(()=>{ks.forEach(k=>k.classList.remove("down"));ks[ix[i]].classList.add("down")},i*st*1000)));
+ fr.forEach((_,i)=>HW.push(setTimeout(()=>{ks.forEach(k=>k.classList.remove("down"));ks[o0+ix[i]].classList.add("down")},i*st*1000)));
  HW.push(setTimeout(()=>ks.forEach(k=>k.classList.remove("down")),fr.length*st*1000+300))}
-WG.piano=el=>{el.innerHTML=`<h3>${t("wgpiano")}</h3>`+pianoHTML({});pianoWire(el)};
-WG.pianoiv=el=>{el.innerHTML=`<h3>${t("wgiv")}</h3>`+pianoHTML({iv:["1","1","½","1","1","1","½"]})+`<button class="sb" id="pp">${t("play")}</button>`;pianoWire(el);el.querySelector("#pp").onclick=()=>playKeys(el,.6)};
-WG.pianobn=el=>{el.innerHTML=`<h3>${t("wgbn")}</h3>`+pianoHTML({bn:1});pianoWire(el)};
+WG.piano=el=>{el.innerHTML=`<h3>${t("wgpiano")}</h3>`+pianoHTML({land:pnLand()});pnBar(el);pianoWire(el)};
+WG.pianoiv=el=>{el.innerHTML=`<h3>${t("wgiv")}</h3>`+pianoHTML({land:pnLand(),iv:["1","1","½","1","1","1","½"]})+`<button class="sb" id="pp">${t("play")}</button>`;pnBar(el);pianoWire(el);el.querySelector("#pp").onclick=()=>playKeys(el,.6)};
+WG.pianobn=el=>{el.innerHTML=`<h3>${t("wgbn")}</h3>`+pianoHTML({land:pnLand(),bn:1});pnBar(el);pianoWire(el)};
+(()=>{let L0=pnLand(),tm;const f=()=>{clearTimeout(tm);tm=setTimeout(()=>{const n=pnLand();if(n!==L0){L0=n;document.querySelectorAll(".wg[data-w^=piano]").forEach(x=>{const g=WG[x.dataset.w];if(g)g(x)})}},200)};addEventListener("resize",f);addEventListener("orientationchange",f)})();
 WG.times=el=>{
  const V=[["round",4,'<ellipse cx="14" cy="26" rx="9" ry="6" fill="none" stroke="currentColor" stroke-width="2.5"/>'],["half",2,'<ellipse cx="12" cy="30" rx="8" ry="5.5" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M19.5 30V6" stroke="currentColor" stroke-width="2.5"/>'],["quarter",1,'<ellipse cx="12" cy="30" rx="8" ry="5.5" fill="currentColor"/><path d="M19.5 30V6" stroke="currentColor" stroke-width="2.5"/>'],["eighth",.5,'<ellipse cx="12" cy="30" rx="8" ry="5.5" fill="currentColor"/><path d="M19.5 30V6q10 6 6 16" fill="none" stroke="currentColor" stroke-width="2.5"/>']];
  el.innerHTML=`<h3>${t("wgtime")}</h3><div class="chips tv">${V.map((v,i)=>`<button data-i="${i}"><svg viewBox="0 0 32 40" width="26" height="34">${v[2]}</svg><br>${t("tv"+v[0])}<br><small>${v[1]===.5?"½":v[1]} ${t("beat")}</small></button>`).join("")}</div>`+pianoHTML({});pianoWire(el);
