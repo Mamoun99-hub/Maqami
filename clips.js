@@ -19,6 +19,8 @@ window.MQ_CLIPS=[
   {maqam:"Bayati", t:"سورة الأحزاب ٣٥ · Surah Al-Ahzab 35", file:"c_bayati_recitation_ahzab.m4a"},
   {maqam:"Hijaz", t:"سورة طه ١٠٥–١١٠ · Surah Ta-Ha 105–110", file:"c_hijaz_recitation_taha.m4a"},
   {maqam:"Kurd", t:"أذان على مقام الكرد · Adhan in Kurd", file:"c_kurd_adhan.m4a"},
+  {maqam:"Saba", t:"صولفيج الصبا · Solfege Saba", k:"sol", file:"c_saba_solfege.m4a"},
+  {maqam:"Nikriz", t:"صولفيج النكريز · Solfege Nikriz", k:"sol", file:"c_nikriz_solfege.m4a"},
   {maqam:"Saba", t:"أذان على مقام الصبا · Adhan in Saba", file:"c_saba_adhan.m4a"},
   {maqam:"Saba", t:"سورة الفاتحة · Al-Fatiha", file:"c_saba_fatiha.m4a"},
   {maqam:"Nikriz", t:"سورة الفاتحة · Al-Fatiha", file:"c_nikriz_fatiha.m4a"},
