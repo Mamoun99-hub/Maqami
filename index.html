@@ -1051,10 +1051,10 @@ const NAVMAP={home:0,d:0,clip:0,qmenu:1,qpick:1,lmenu:2,lessons:2,set:3};
 function navGo(i){if(i===3){openSet();return}const v=["home","qmenu","lmenu"][i];S.view=v;render();try{window.scrollTo({top:0})}catch(e){}}
 function navR(){let n=document.getElementById("nav");if(!n){n=document.createElement("div");n.id="nav";document.body.appendChild(n)}
  const v=S.view,hide=v==="quiz",act=NAVMAP[v],ic=[
- '<svg viewBox="0 0 24 24"><circle cx="4.5" cy="19" r="2.2"/><circle cx="9.5" cy="14" r="2.2"/><circle cx="14.5" cy="9" r="2.2"/><circle cx="19.5" cy="4.5" r="2.2" fill="currentColor"/></svg>',
- '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.4 9.4a2.7 2.7 0 1 1 3.9 2.4c-.9.5-1.3 1-1.3 2"/><circle cx="12" cy="17" r=".6" fill="currentColor"/></svg>',
- '<svg viewBox="0 0 24 24"><path d="M3 5h6.5A2.5 2.5 0 0 1 12 7.5V20a2 2 0 0 0-2-2H3z"/><path d="M21 5h-6.5A2.5 2.5 0 0 0 12 7.5V20a2 2 0 0 1 2-2h7z"/></svg>',
- '<svg viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg>'],
+ '<svg viewBox="0 0 24 24"><path d="M9 17.5V6l10-2v11.5"/><path d="M9 10l10-2"/><circle cx="6.5" cy="17.5" r="2.6" fill="currentColor"/><circle cx="16.5" cy="15.5" r="2.6" fill="currentColor"/></svg>',
+ '<svg viewBox="0 0 24 24"><path d="M6 8.5a6.5 6.5 0 1 1 13 0c0 6-6 6-6 10a3.5 3.5 0 1 1-7 0"/><path d="M15 8.5a2.5 2.5 0 0 0-5 0v1a2 2 0 1 1 0 4"/></svg>',
+ '<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.2"/><path d="M7.5 12v7M12 12v7M16.5 12v7"/><path d="M7.5 5v7M12 5v7M16.5 5v7" stroke-width="3.4" stroke-linecap="butt"/></svg>',
+ '<svg viewBox="0 0 24 24"><path d="M6 4v16M12 4v16M18 4v16"/><rect x="3.8" y="13" width="4.4" height="3.2" rx="1" fill="currentColor"/><rect x="9.8" y="7" width="4.4" height="3.2" rx="1" fill="currentColor"/><rect x="15.8" y="11" width="4.4" height="3.2" rx="1" fill="currentColor"/></svg>'],
  lb=[t("tmaq"),t("tq"),t("lessons"),t("settings")];
  n.className=hide?"off":"";document.body.classList.toggle("hn",!hide);
  n.innerHTML=ic.map((x,i)=>`<button class="nb${act===i?" on":""}" onclick="navGo(${i})" aria-label="${lb[i]}">${x}<span>${lb[i]}</span></button>`).join("")}
