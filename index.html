@@ -121,8 +121,8 @@ html[lang=en] .ttl{font-family:Cinzel,Georgia,serif;font-size:clamp(44px,15vw,68
 .wk{position:absolute;top:0;bottom:0;background:#fbf6e6;border:1px solid #8a7a4a;border-radius:0 0 8px 8px;color:#222;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;font-size:12px;padding-bottom:6px;box-sizing:border-box;cursor:pointer}
 .wk em{font-style:normal;color:#9a7418;font-size:13px;font-weight:bold;position:absolute;top:70%;right:-6px;z-index:3}
 .bk{position:absolute;top:0;height:60%;background:#1b1b1b;border-radius:0 0 6px 6px;z-index:2;color:#fff;font-size:7.5px;display:flex;align-items:flex-end;justify-content:center;padding-bottom:4px;box-sizing:border-box;cursor:pointer}
-.pn *{touch-action:manipulation;-webkit-tap-highlight-color:transparent}.pnm{justify-content:center}.pn.l3{height:170px;margin-left:calc(50% - 50vw + 8px);margin-right:calc(50% - 50vw + 8px)}.pn.l3 .wk{font-size:10px;padding-bottom:4px}.pn.l3 .wk em{font-size:11px;right:-5px}.pn.l3 .wk sub{font-size:8px;opacity:.6}.pn.l3 .bk span{display:none}.sb.on{background:var(--gold);color:#10261f}.pn.q .wk.qk:after{content:"¼↓";position:absolute;top:6px;font-size:10px;color:#9a7418;font-weight:bold}.pn .bk span{line-height:1.15;text-align:center;font-size:8.5px}
-.wk.down,.bk.down{background:var(--gold);color:#10261f}
+.pn *{touch-action:manipulation;-webkit-tap-highlight-color:transparent}.pnm{justify-content:center}.pn.l3{height:170px;margin-left:calc(50% - 50vw + 8px);margin-right:calc(50% - 50vw + 8px)}.pn.l3 .wk{font-size:9px;padding-bottom:4px;line-height:1.15;text-align:center}.pn .wk span{text-align:center}.pn:not(.l3) .wk{font-size:11px}.pn.l3 .wk em{font-size:11px;right:-5px}.pn.l3 .wk sub{font-size:8px;opacity:.6}.pn.l3 .bk span{font-size:7px}.sb.on{background:var(--gold);color:#10261f}.pn.q .wk.qk:after{content:"¼↓";position:absolute;top:6px;font-size:10px;color:#9a7418;font-weight:bold}.pn .bk span{color:#fff!important;text-shadow:0 1px 2px #000;line-height:1.15;text-align:center;font-size:8.5px}
+.wk.down,.bk.down{background:var(--gold);color:#10261f}.bk.down span{color:#10261f!important;text-shadow:none}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.chips button{font:inherit;font-size:13px;padding:6px 10px;border-radius:14px;border:1px solid var(--bd);background:transparent;color:var(--mu);cursor:pointer}.chips .on{background:var(--gold);color:#10261f;border-color:var(--gold)}
 .chips.tv button{flex:1;text-align:center;line-height:1.35}.chips.tv small{font-family:sans-serif}
 .stf{width:100%;direction:ltr}.stf line,.stf path{stroke:var(--tx);stroke-width:1.2;fill:none}.stf .nh{fill:var(--tx);cursor:pointer}.stf .ac{fill:var(--gold);font-size:15px}.stf .sn{fill:var(--tx);font-size:12px;text-anchor:middle}.stf .iv{fill:var(--gold);font-size:12px;text-anchor:middle;font-family:sans-serif}
@@ -984,16 +984,18 @@ Object.assign(T,{course:["الدورة التدريبية","Training course"],so
  wgstaff:["🎼 اختر المقام: السلم على المدرّج مع الأبعاد (اضغط على النغمة لتسمعها)","🎼 Pick a maqam: its scale on the staff with steps (tap a note to hear it)"]});
 const LW={0:["freq"],2:["piano"],3:["pianoiv"],4:["pianobn"],6:["times"],8:["staff"]};
 const KS=[0,2,4,5,7,9,11,12],WG={},KW=[0,2,4,5,7,9,11];
-const PNN={ar:["دو","ري","مي","فا","صول","لا","سي"],fa:["دو","ر","می","فا","سل","لا","سی"],en:["C","D","E","F","G","A","B"],it:["Do","Re","Mi","Fa","Sol","La","Si"]};
-const PNL={ar:"عربي",fa:"فارسی",en:"English",it:"Italiano"};
+const PNN={ar:["دو","ري","مي","فا","صول","لا","سي"],fa:["راست","دوكاه","سيكاه","جهاركاه","نوى","حسيني","أوج"],en:["C","D","E","F","G","A","B"],it:["Do","Re","Mi","Fa","Sol","La","Si"]};
+const PNL={ar:"عربي",fa:"فارسی (راست…)",en:"English",it:"Italiano"};
 let PNM=(()=>{try{return localStorage.getItem("mq_pnm")||"ar"}catch(e){return"ar"}})();if(!PNN[PNM])PNM="ar";
 const pnLand=()=>{try{return matchMedia("(orientation:landscape)").matches&&innerWidth>=560&&innerHeight<=520}catch(e){return false}};
-function pnName(i,acc){const n=PNN[PNM];return n[i%7]}
+const FAN=["قرار<br>راست","قرار<br>دوكاه","قرار<br>سيكاه","قرار<br>جهاركاه","يكاه","عشيران","عراق","راست","دوكاه","سيكاه","جهاركاه","نوى","حسيني","أوج","كردان","محير","سنبلة","بزرك","رمل<br>توتي","جواب<br>حسيني","جواب<br>أوج","جواب<br>كردان"];
+function pnName(i,land){if(PNM==="fa")return FAN[(land?0:7)+i];return PNN[PNM][i%7]}
 function pianoHTML(o){const oc=o.land?3:1,N=7*oc+1,w=100/N,off=o.land?-12:0;let h=`<div class="pn${o.land?" l3":""}" data-off="${off}">`;
  for(let i=0;i<N;i++){const s=12*Math.floor(i/7)+(i%7===0&&i===7*oc?0:KW[i%7])+(i===7*oc?0:0);const sem=i===7*oc?12*oc:12*Math.floor(i/7)+KW[i%7];
-  h+=`<div class="wk${i<7*oc&&(i%7===2||i%7===6)?" qk":""}" data-s="${sem+off}" style="left:${i*w}%;width:${w}%">${o.iv&&i<N-1?`<em>${o.iv[i%7]}</em>`:""}<span>${pnName(i)}${o.land&&(i%7===0)?`<sub>${4+Math.floor(i/7)-1}</sub>`:""}</span></div>`}
- for(let i=0;i<N-1;i++){if([0,1,3,4,5].includes(i%7)){const sem=12*Math.floor(i/7)+KW[i%7]+1,a=pnName(i),b=pnName(i+1);const sh=PNM==="ar"?"♯":"♯",fl="♭";
-  h+=`<div class="bk" data-s="${sem+off}" style="left:${(i+1)*w-w*.3}%;width:${w*.6}%">${o.bn?`<span>${a}${sh}<br>${b}${fl}</span>`:""}</div>`}}
+  h+=`<div class="wk${i<7*oc&&(i%7===2||i%7===6)?" qk":""}" data-s="${sem+off}" style="left:${i*w}%;width:${w}%">${o.iv&&i<N-1?`<em>${o.iv[i%7]}</em>`:""}<span>${pnName(i,o.land)}${o.land&&PNM!=="fa"&&(i%7===0)?`<sub>${4+Math.floor(i/7)-1}</sub>`:""}</span></div>`}
+ for(let i=0;i<N-1;i++){if([0,1,3,4,5].includes(i%7)){const sem=12*Math.floor(i/7)+KW[i%7]+1,a=pnName(i,o.land).replace(/<br>/g," "),b=pnName(i+1,o.land).replace(/<br>/g," ");const sh="♯",fl="♭";
+  const oi=o.land?Math.floor(i/7):1,k=[0,1,3,4,5].indexOf(i%7),bn0=["زركلاه","كرد","حجاز","حصار","عجم"][k],pre=oi===0?"قرار":oi===2?"جواب":"",fb=k===4&&oi===0?"عجم<br>عشيران":(pre?pre+"<br>"+bn0:bn0);
+  h+=`<div class="bk" data-s="${sem+off}" style="left:${(i+1)*w-w*.3}%;width:${w*.6}%">${o.bn?`<span>${PNM==="fa"?fb:a+sh+"<br>"+b+fl}</span>`:""}</div>`}}
  return h+"</div>"}
 function pianoWire(el){const ks=el.querySelectorAll(".wk"),pn=el.querySelector(".pn"),T={};let lt=0;
  pn.addEventListener("pointerdown",e=>{const k=e.target.closest("[data-s]");if(!k)return;e.preventDefault();ring([261.63*Math.pow(2,(+k.dataset.s-(window.PQ&&k.classList.contains("qk")?.5:0))/12)],0,1.4,()=>{});k.classList.add("down");clearTimeout(T[k.dataset.s]);T[k.dataset.s]=setTimeout(()=>k.classList.remove("down"),260)});
