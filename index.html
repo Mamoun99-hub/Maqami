@@ -10,10 +10,10 @@
 <meta name="apple-mobile-web-app-title" content="مقامي">
 <meta charset="utf-8">
 <script src="clips.js"></script>
-<title>مدرّب المقامات</title>
-<meta name="claude:search" content="تطبيق عربي لتدريب الأذن على المقامات الصوتية الثمانية والمقامات الفرعية. يعرض السلم الموسيقي لكل مقام مع تشغيله، واختبار بين السلالم، وأقسام للاستماع إلى مقاطع قرآن وأناشيد واختبار تمييزها. بتصميم داكن فخم بالأخضر والذهبي.">
+<title>مقامي — مدرّب المقامات</title>
+<meta name="claude:search" content="تطبيق عربي لتدريب الأذن على المقامات الصوتية الثمانية والمقامات الفرعية. يعرض السلم الموسيقي لكل مقام مع تشغيله، واختبار بين السلالم، وأقسام للاستماع إلى مقاطع قرآن وأناشيد واختبار تمييزها، وصفحة تقدّم تعرض الدقة في كل مقام. بتصميم داكن فخم بالأخضر والذهبي.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@600&family=Cinzel:wght@600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Reem+Kufi:wght@600&family=Cinzel:wght@600&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f6f0e1;--card:#fffaf0;--tx:#1c2a24;--mu:#6b6a5a;--gold:#9a7418;--ac:#0e5a47;--ok:#1d7a4a;--bad:#b3392f;--bd:#dccfaa;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#07201b;--card:#0d2e27;--tx:#f3ead2;--mu:#a9b5a6;--gold:#d8b45a;--ac:#2fb18c;--ok:#4cc98a;--bad:#e8715f;--bd:#1f4a40}}
@@ -109,7 +109,7 @@ html[lang=en] .ttl{font-family:Cinzel,Georgia,serif;font-size:clamp(44px,15vw,68
 .seg.sm button{font-size:12px;padding:6px 4px}
 .seg.s4 button,.seg.s4 button:last-child:nth-child(odd){flex:1 1 22%;font-size:13px;padding:10px 2px}
 .mc.row{display:flex;justify-content:center;align-items:center;text-align:center;padding:22px 24px;position:relative}.mc.row .chev{position:absolute;top:50%;transform:translateY(-50%);inset-inline-end:20px}.mc.row b{font-size:26px;margin:0}.chev{font-style:normal;font-size:36px;color:var(--gold);line-height:1}
-.back{display:none}@media (hover:hover) and (pointer:fine){.back{display:inline-block}}
+.back{display:inline-flex;align-items:center;justify-content:center;min-width:48px;min-height:48px;margin:0 0 4px -10px;padding:0;border:0;background:none;color:var(--gold);cursor:pointer;-webkit-tap-highlight-color:transparent;filter:drop-shadow(0 1px 1.5px rgba(0,0,0,.25));transition:transform .15s,opacity .15s}.back svg{display:block;width:15px;height:24px}[dir=rtl] .back{margin:0 -10px 4px 0}[dir=rtl] .back svg{transform:scaleX(-1)}.back:active{opacity:.55;transform:translateX(-3px)}[dir=rtl] .back:active{transform:translateX(3px)}
 .top{justify-content:flex-end;flex-direction:row-reverse}.cx{font:inherit;font-size:22px;background:none;border:0;color:var(--gold);cursor:pointer}
 .hb{background:none;border:0;padding:8px 10px;cursor:pointer;line-height:0;-webkit-tap-highlight-color:transparent}.hb svg{display:block}.hb:active{opacity:.6}
 .ov{position:fixed;inset:0;z-index:50;display:block;padding:0;background:none;overflow:visible}
@@ -372,7 +372,7 @@ mk("الحجاز","Hijaz",4,[2,6,2,4,2,4,4],["ري","مي♭","فا♯","صول"
   d:["يتميز ببعد ونصف بين الدرجة الثانية والثالثة. مدرسة تقول: صاعد حجاز-نهاوند، هابط راست-حجاز.","Marked by a step of one and a half tones between the 2nd and 3rd notes. One school: up Hijaz–Nahawand, down Rast–Hijaz."]},[
  mk("زنجران","Zanjaran",4,[2,6,2,4,4,4,2],["ري","مي♭","فا♯","صول","لا","سي","دو♯","ري"],{j:["حجاز ري + عجم صول","Hijaz on Re + Ajam on Sol"],q:"ري",d:["حجاز في البداية وعجم عند الصول.","Hijaz at the start, Ajam from Sol."]}),
  mk("حجاز كار","Hijaz Kar",4,[2,6,2,4,2,6,2],["ري","مي♭","فا♯","صول","لا","سي♭","دو♯","ري"],{j:["حجاز ري + جنس نوأثر","Hijaz on Re + Nawa Athar genus"],q:"ري",d:["حجاز في البداية وجنس نوأثر في الأعلى.","Hijaz at the start with the Nawa Athar genus above."]})]),
-mk("السيكا","Sikah",7,[3,4,4,3,3,4,3],["مي↓","فا","صول","لا","سي↓","دو","ري","مي↓"],
+mk("السيكاه","Sikah",7,[3,4,4,3,3,4,3],["مي↓","فا","صول","لا","سي↓","دو","ري","مي↓"],
  {j:["طبع (3 نغمات) على المي نصف بيمول + جنس فرع","Sikah trichord on half-flat Mi + a branch genus"],q:"مي↓",
   d:["مقام يقوم على «الطبع» وهو ثلاث نغمات فقط، ويستقر على المي نصف بيمول.","Built on the 'tabʿ', a trichord of only three notes, and rests on half-flat Mi."]},[
  mk("هزام","Huzam",7,[3,4,2,6,2,4,3],["مي↓","فا","صول","لا♭","سي","دو","ري","مي↓"],{j:["طبع سيكاه على مي نصف بيمول + حجاز صول","Sikah trichord on half-flat Mi + Hijaz on Sol"],q:"مي↓",g:"صول",h:"ري",z:"ري",d:["سيكاه في البداية وحجاز عند الصول.","Sikah at the start, Hijaz from Sol."]}),
@@ -415,7 +415,7 @@ Object.keys(EXTRA).forEach(k=>{const m=[...MAIN,...MAIN.flatMap(x=>x.subs)].find
 let S={view:"splash",i:0,j:-1,seg:"scale"};
 (function(){const A0=window.Audio;window.MQAU=new Set();window.Audio=function(...a){const o=new A0(...a);if(MQAU.size>40)MQAU.forEach(x=>{if(x.paused)MQAU.delete(x)});MQAU.add(o);return o};window.Audio.prototype=A0.prototype})();
 function stopAll(){try{MQAU.forEach(a=>{try{a.pause()}catch(e){}})}catch(e){}try{document.querySelectorAll("audio").forEach(a=>{try{a.pause()}catch(e){}})}catch(e){}try{if(PA)PA.pause()}catch(e){}try{if(cur)cur.pause()}catch(e){}try{if(ctx&&ctx.state==="running")ctx.suspend()}catch(e){}}
-document.addEventListener("visibilitychange",()=>{if(document.hidden)stopAll()});
+document.addEventListener("visibilitychange",()=>{if(document.hidden){stopAll();stopSing()}});
 let ctx=null,q=null,RKEY="";
 const FORMS={
  "Nahawand":[
@@ -510,7 +510,7 @@ const nm=x=>L==="ar"?x:x.replace(/دو|ري|مي|فا|صول|لا|سي/,m=>SOL[m
 const mn=m=>RTL()?m.n:m.en, mo=m=>RTL()?m.en:m.n;
 function setLang(l){L=l||(L==="ar"?"en":"ar");try{localStorage.setItem("lang",L)}catch(e){}render();if(document.getElementById("set"))openSet();if(document.getElementById("plan"))planR()}
 // ===== مقاطع المستخدم (تُحفظ على الجهاز) =====
-Object.assign(T,{addc:["إضافة مقطع","Add a clip"],ctitle:["عنوان المقطع (مثال: الفاتحة - اسم القارئ)","Clip title (e.g. Al-Fatiha – reciter)"],curl:["أو رابط مباشر لملف صوت (اختياري)","Or a direct audio link (optional)"],cadd:["إضافة","Add"],cdel:["حذف","Delete"],allqs:["اختبار شامل للسلالم","All-scales quiz"],allqc:["اختبار المقاطع","Clips quiz"],result:["النتيجة النهائية","Final result"],rgood:["ممتاز! أذنك متمكّنة 👏","Excellent! Your ear is sharp 👏"],rmid:["جيد، تحتاج إلى مزيد من التدريب","Good — a little more practice will help"],rlow:["حاول مرة أخرى، فالتكرار يقوّي الأذن","Try again — repetition trains the ear"],again:["هل تريد إعادة الاختبار؟","Do you want to retake the quiz?"],retake:["إعادة الاختبار","Retake quiz"],noretake:["لا، رجوع","No, go back"],finish:["عرض النتيجة","Show result"],qn:["السؤال","Question"],nofam:["هذا المقام ما إله مقامات فرعية بعد، فما في خيارات كافية للاختبار.","This maqam has no sub-maqamat yet, so there are not enough options for the quiz."],allql:["اختبار الصولفيج","Solfege quiz"],ql:["اختبار الصولفيج","Solfege quiz"],qlq:["استمع للصولفيج، من أي مقام هو؟","Listen to the solfege. Which maqam is it?"],name:["مقامي","Maqami"],tmaq:["المقامات","Maqamat"],tq:["الاختبارات","Quizzes"],lessons:["الدروس","Lessons"],qmain:["المقامات الأصلية","Main maqamat"],qboth:["الأصلية والفرعية","Main + sub-maqamat"],lnext:["الدرس التالي ←","Next lesson →"],jins:["الأجناس","Genera"],q:["درجة الاستقرار","Stability note"],g:["الغماز","Ghammaz (dominant)"],h:["الحساس","Sensitive note"],z:["الظهير","Support note"],ivl:["الأبعاد","Intervals"],cerr:["هذا الملف مش صوتي. اختر ملف صوت فقط (mp3 أو m4a أو wav...) وليس فيديو.","That is not an audio file. Choose audio only (mp3, m4a, wav…), not video."],cnote:["المقاطع تُحفظ على جهازك فقط في هذا المتصفح.","Clips are saved only on this device in this browser."]});
+Object.assign(T,{addc:["إضافة مقطع","Add a clip"],ctitle:["عنوان المقطع (مثال: الفاتحة - اسم القارئ)","Clip title (e.g. Al-Fatiha – reciter)"],curl:["أو رابط مباشر لملف صوت (اختياري)","Or a direct audio link (optional)"],cadd:["إضافة","Add"],cdel:["حذف","Delete"],allqs:["اختبار شامل للسلالم","All-scales quiz"],allqc:["اختبار المقاطع","Clips quiz"],result:["النتيجة النهائية","Final result"],rgood:["ممتاز! أذنك متمكّنة 👏","Excellent! Your ear is sharp 👏"],rmid:["جيد، تحتاج إلى مزيد من التدريب","Good — a little more practice will help"],rlow:["حاول مرة أخرى، فالتكرار يقوّي الأذن","Try again — repetition trains the ear"],again:["هل تريد إعادة الاختبار؟","Do you want to retake the quiz?"],retake:["إعادة الاختبار","Retake quiz"],noretake:["لا، رجوع","No, go back"],finish:["عرض النتيجة","Show result"],qn:["السؤال","Question"],nofam:["لا توجد مقامات فرعية لهذا المقام بعد، لذلك لا تكفي الخيارات للاختبار.","This maqam has no sub-maqamat yet, so there are not enough options for the quiz."],allql:["اختبار الصولفيج","Solfege quiz"],ql:["اختبار الصولفيج","Solfege quiz"],qlq:["استمع للصولفيج، من أي مقام هو؟","Listen to the solfege. Which maqam is it?"],name:["مقامي","Maqami"],tmaq:["المقامات","Maqamat"],tq:["الاختبارات","Quizzes"],lessons:["الدروس","Lessons"],qmain:["المقامات الأصلية","Main maqamat"],qboth:["الأصلية والفرعية","Main + sub-maqamat"],lnext:["الدرس التالي ←","Next lesson →"],jins:["الأجناس","Genera"],q:["درجة الاستقرار","Stability note"],g:["الغماز","Ghammaz (dominant)"],h:["الحساس","Sensitive note"],z:["الظهير","Support note"],ivl:["الأبعاد","Intervals"],cerr:["هذا الملف ليس صوتياً. اختر ملف صوت فقط (mp3 أو m4a أو wav...) وليس فيديو.","That is not an audio file. Choose audio only (mp3, m4a, wav…), not video."],cnote:["المقاطع تُحفظ على جهازك فقط في هذا المتصفح.","Clips are saved only on this device in this browser."]});
 let UC={},idb=null;
 function idbOpen(cb){try{const r=indexedDB.open("mq",1);r.onupgradeneeded=()=>r.result.createObjectStore("c");r.onsuccess=()=>{idb=r.result;cb()};r.onerror=()=>cb()}catch(e){cb()}}
 function idbLoad(){if(!idb)return;try{const rq=idb.transaction("c").objectStore("c").openCursor();rq.onsuccess=()=>{const c=rq.result;if(c){UC[c.key]=c.value;c.continue()}else render()}}catch(e){}}
@@ -535,8 +535,8 @@ const NS=p=>`<svg viewBox="0 0 32 40" width="22" height="30" style="color:var(--
 const NP=['<ellipse cx="14" cy="26" rx="9" ry="6" fill="none" stroke="currentColor" stroke-width="2.5"/>','<ellipse cx="12" cy="30" rx="8" ry="5.5" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M19.5 30V6" stroke="currentColor" stroke-width="2.5"/>','<ellipse cx="12" cy="30" rx="8" ry="5.5" fill="currentColor"/><path d="M19.5 30V6" stroke="currentColor" stroke-width="2.5"/>','<ellipse cx="12" cy="30" rx="8" ry="5.5" fill="currentColor"/><path d="M19.5 30V6q10 6 6 16" fill="none" stroke="currentColor" stroke-width="2.5"/>'];
 const LESSONS=[
 {t:["الصوت والتردد","Sound and frequency"],b:[
-`<p><b>الصوت:</b> تردد آلي يتحرك على شكل موجات، وهو من مباحث علم الفيزياء.</p><p><b>التردد:</b> عدد الذبذبات في الموجة الصوتية، ويقاس بالهيرتز (Hz).</p>${TB(["النوع","التردد","الصوت"],[["قرار","أقل","رخيم"],["جواب","أكثر","رفيع"]])}<p>أذن الإنسان تسمع من 20 إلى 20,000 موجة في الثانية فقط.</p>${TB(["الصوت","ذبذباته"],[["نغمي","دورية منتظمة، ومنها تتولد المقامات"],["غير نغمي","غير منتظمة"]])}<p>حسب الملف: الدو = 520 هيرتز.</p>`,
-`<p><b>Sound:</b> a mechanical vibration travelling as waves; it belongs to physics.</p><p><b>Frequency:</b> the number of vibrations in a sound wave, measured in hertz (Hz).</p>${TB(["Type","Frequency","Sound"],[["Qarar","Lower","Deep"],["Jawab","Higher","Thin"]])}<p>The human ear hears only from 20 to 20,000 waves per second.</p>${TB(["Sound","Vibrations"],[["Tonal","Periodic and regular; maqamat arise from them"],["Non-tonal","Irregular"]])}<p>According to the notes: Do = 520 Hz.</p>`]},
+`<p><b>الصوت:</b> تردد آلي يتحرك على شكل موجات، وهو من مباحث علم الفيزياء.</p><p><b>التردد:</b> عدد الذبذبات في الموجة الصوتية، ويقاس بالهيرتز (Hz).</p>${TB(["النوع","التردد","الصوت"],[["قرار","أقل","رخيم"],["جواب","أكثر","رفيع"]])}<p>أذن الإنسان تسمع من 20 إلى 20,000 موجة في الثانية فقط.</p>${TB(["الصوت","ذبذباته"],[["نغمي","دورية منتظمة، ومنها تتولد المقامات"],["غير نغمي","غير منتظمة"]])}<p>في هذا التطبيق: الدو ≈ 262 هيرتز، وجوابه ≈ 523 هيرتز.</p>`,
+`<p><b>Sound:</b> a mechanical vibration travelling as waves; it belongs to physics.</p><p><b>Frequency:</b> the number of vibrations in a sound wave, measured in hertz (Hz).</p>${TB(["Type","Frequency","Sound"],[["Qarar","Lower","Deep"],["Jawab","Higher","Thin"]])}<p>The human ear hears only from 20 to 20,000 waves per second.</p>${TB(["Sound","Vibrations"],[["Tonal","Periodic and regular; maqamat arise from them"],["Non-tonal","Irregular"]])}<p>In this app: Do ≈ 262 Hz, and its jawab (octave) ≈ 523 Hz.</p>`]},
 {t:["النغم وعناصره","Melody and its elements"],b:[
 `${TB(["#","لماذا تختلف الأصوات؟"],[["1","طابع الصوت ونوعه"],["2","شدة الصوت وانخفاضه"],["3","درجة الصوت النغمية"]])}<p><b>النغم:</b> جمع الأصوات النغمية والتأليف بينها.</p>${TB(["عنصر النغم","معناه"],[["اللحن","طريقة الأداء أو المقام"],["الإيقاع","ضبط سرعة اللحن وسرعة الأداء"],["الهارموني","دمج طبقة إنشادية مع طبقات أخرى أو مع لحن مختلف"]])}`,
 `${TB(["#","Why do voices differ?"],[["1","Character and type of the sound (timbre)"],["2","Loudness and softness"],["3","Pitch of the note"]])}<p><b>Melody (naghm):</b> gathering tonal sounds and combining them.</p>${TB(["Element","Meaning"],[["Lahn","The way of performance, or the maqam"],["Rhythm","Controlling the speed of the melody and performance"],["Harmony","Blending a vocal layer with other layers or a different melody"]])}`]},
@@ -559,8 +559,8 @@ const LESSONS=[
 `<p><b>المقام:</b> مجموعة نغمات متتابعة مرتبة بشكل محدد.</p>${TB(["الوحدة","عدد نغماتها","أين"],[["المقام","8","كل المقامات"],["الطبع","3","السيكاه فقط"],["الجنس","4","كل المقامات"],["العقد","5","النوى أثر"]])}${TB(["الجزء","وظيفته"],[["جنس الأصل","يحدد عائلة المقام"],["جنس الفرع","يحدد المقام الفرعي"]])}<p>لكل مقام: درجة الاستقرار، الغماز، الحساس، الظهير. و<b>التصوير</b>: تأدية المقام على درجة غير المتعارف عليها.</p>`,
 `<p><b>Maqam:</b> a set of consecutive notes arranged in a specific way.</p>${TB(["Unit","Notes","Where"],[["Maqam","8","All maqamat"],["Tab'","3","Sikah only"],["Jins","4","All maqamat"],["Iqd","5","Nawa Athar"]])}${TB(["Part","Role"],[["Lower jins","Sets the maqam family"],["Upper jins","Sets the sub-maqam"]])}<p>Each maqam has a stability note, ghammaz, sensitive note and support note. <b>Tasweer</b> means performing it on a different note than usual.</p>`]},
 {t:["العائلات المقامية","Maqam families"],b:[
-`${TB(["العائلة","المقامات الفرعية","الاستقرار"],[["العجم","شوق أفزا","دو"],["الراست","دناشين، سوزناك، نيروز، ماهور","دو"],["النهاوند","عشاق مصري","دو"],["البياتي","شوري، حسيني","ري"],["الكرد","لامي، طرز نوين","ري"],["الحجاز","زنجران، حجاز كار","ري"],["الصبا","—","ري"],["السيكاه","هزام، بستنيكار، مستعار، عراق","مي نصف بيمول"]])}`,
-`${TB(["Family","Sub-maqamat","Stability"],[["Ajam","Shawq Afza","Do"],["Rast","Dunashin, Suznak, Nayruz, Mahur","Do"],["Nahawand","Ushaq Masri","Do"],["Bayati","Shuri, Husseini","Re"],["Kurd","Lami, Tarz Nawin","Re"],["Hijaz","Zanjaran, Hijaz Kar","Re"],["Saba","—","Re"],["Sikah","Huzam, Bastanikar, Mustaar, Iraq","Half-flat Mi"]])}`]}
+`${TB(["العائلة","المقامات الفرعية","الاستقرار"],[["العجم","شوق أفزا","دو"],["الراست","سوزناك، نيروز، ماهور","دو"],["النهاوند","عشاق مصري","دو"],["البياتي","شوري، حسيني","ري"],["الكرد","لامي، طرز نوين","ري"],["الحجاز","زنجران، حجاز كار","ري"],["الصبا","—","ري"],["السيكاه","هزام، بستنيكار، مستعار، عراق","مي نصف بيمول"],["النكريز","نوا أثر، أثر كرد","دو"]])}`,
+`${TB(["Family","Sub-maqamat","Stability"],[["Ajam","Shawq Afza","Do"],["Rast","Suznak, Nayruz, Mahur","Do"],["Nahawand","Ushaq Masri","Do"],["Bayati","Shuri, Husseini","Re"],["Kurd","Lami, Tarz Nawin","Re"],["Hijaz","Zanjaran, Hijaz Kar","Re"],["Saba","—","Re"],["Sikah","Huzam, Bastanikar, Mustaar, Iraq","Half-flat Mi"],["Nikriz","Nawa Athar, Athar Kurd","Do"]])}`]}
 ];
 // ===== مشغّل المقاطع مع التموجات =====
 let PA=null;const WF={};
@@ -689,10 +689,10 @@ Object.assign(T,{asl:["جنس الأصل","Lower jins"],furu:["جنس الفرع
  leg2:["★ نغمة الغماز (بداية جنس الفرع)","★ Ghammaz note (start of the upper jins)"],singtab:["🎤 غنِّ","🎤 Sing"],
  settings:["الإعدادات","Settings"],setlang:["اللغة","Language"],settheme:["المظهر","Appearance"],thauto:["تلقائي","Auto"],thlight:["فاتح","Light"],thdark:["داكن","Dark"],
  setname:["اسمك","Your name"],pnph:["اكتب اسمك","Enter your name"],save:["حفظ","Save"],login:["تسجيل الدخول","Sign in"],loginsoon:["قريباً مع التطبيق الحقيقي","Coming with the real app"],hello:["أهلاً","Hello"]});
-let TH="auto",PN="";try{TH=localStorage.getItem("theme")||"auto";PN=localStorage.getItem("pname")||""}catch(e){}
+let TH="auto",PN="";try{TH=localStorage.getItem("theme")||"auto";PN=(localStorage.getItem("pname")||"").replace(/[<>"&]/g,"")}catch(e){}
 const applyTheme=()=>{const d=document.documentElement;if(TH==="auto")d.removeAttribute("data-theme");else d.setAttribute("data-theme",TH)};
 function setTheme(x){TH=x;try{localStorage.setItem("theme",x)}catch(e){}applyTheme();render()}
-function saveName(){PN=document.getElementById("pn").value.trim();try{localStorage.setItem("pname",PN)}catch(e){}render();const bb=document.querySelector(".setp .btn");if(bb)bb.textContent="✓ "+t("save")}
+function saveName(){PN=document.getElementById("pn").value.replace(/[<>"&]/g,"").trim();try{localStorage.setItem("pname",PN)}catch(e){}render();const bb=document.querySelector(".setp .btn");if(bb)bb.textContent="✓ "+t("save")}
 let SCY=0;
 function lockPage(){if(document.body.classList.contains("lk"))return;SCY=window.scrollY||0;document.body.style.top=(-SCY)+"px";document.body.classList.add("lk")}
 function unlockPage(){if(!document.body.classList.contains("lk"))return;document.body.classList.remove("lk");document.body.style.top="";window.scrollTo(0,SCY)}
@@ -706,7 +706,7 @@ function openSet(){S.view="set";render();try{window.scrollTo(0,0)}catch(e){}}
 const spl=m=>{if(m.sp!==undefined)return m.sp;const par=S.j>=0?MAIN[S.i]:m,g=(m.info&&m.info.g)||(par.info&&par.info.g)||"صول",i=m.nt.findIndex(x=>x.replace(/[↓♭♯]/g,"")===g);return i>0?i:4};
 const brackets=m=>{const sp=spl(m),tab=(S.j>=0?MAIN[S.i]:m).en==="Sikah";return `<div class="br"><div class="b1" style="flex:${sp}">${t(tab?"tabn":"asl")}</div><div class="b2" style="flex:${m.nt.length-sp}">${t("furu")}</div></div>`};
 const tempoUI=()=>`<div class="tp"><span>${t("tempo")}</span><input type="range" min="0.5" max="2" step="0.25" value="${S.tempo||1}" oninput="S.tempo=+this.value;document.getElementById('tv').textContent=this.value+'x'"><b id="tv">${S.tempo||1}x</b></div>`;
-Object.assign(T,{pickt:["اختر المقامات التي تدخل في الاختبار","Choose the maqamat for the quiz"],pall:["تحديد الكل","Select all"],pnone:["إلغاء الكل","Clear all"],pstart:["ابدأ الاختبار","Start quiz"],pcnt:["المحدد:","Selected:"],pneed:["اختر مقامين على الأقل","Pick at least two"],pnoclip:["المقامات المشطوبة ما فيها مقاطع.","Struck-through maqamat have no clips."]});
+Object.assign(T,{pickt:["اختر المقامات التي تدخل في الاختبار","Choose the maqamat for the quiz"],pall:["تحديد الكل","Select all"],pnone:["إلغاء الكل","Clear all"],pstart:["ابدأ الاختبار","Start quiz"],pcnt:["المحدد:","Selected:"],pneed:["اختر مقامين على الأقل","Pick at least two"],pnoclip:["المقامات المشطوبة لا تحتوي على مقاطع.","Struck-through maqamat have no clips."]});
 function pickQ(k,sub){S.pk={k,sub:!!sub};if(!S.sel)S.sel=new Set(ALL().filter(x=>!lockedX(x)));S.view="qpick";render();window.scrollTo(0,0)}
 const lockedX=x=>lockedF(MAIN.findIndex(m=>m===x||m.subs.includes(x)));
 function togSel(i,j){if(lockedF(i)){showPay();return}const x=j<0?MAIN[i]:MAIN[i].subs[j];S.sel.has(x)?S.sel.delete(x):S.sel.add(x);render()}
@@ -776,7 +776,7 @@ const obSeen=()=>{try{return !!(localStorage.getItem("mq_ob")||localStorage.getI
 function obStart(){if(obSeen())return false;try{const nl=(navigator.language||"en").slice(0,2).toLowerCase();if(!localStorage.getItem("lang")){L=["ar","en","id","tr","ur","fa"].includes(nl)?nl:"en";applyTheme();render()}}catch(e){}let el=document.getElementById("ob");if(el)el.remove();el=document.createElement("div");el.id="ob";el.className="ob";document.body.appendChild(el);OBS=0;obR();return true}
 function obSetL(l){setLang(l);obR()}
 function obSetT(x){TH=x;try{localStorage.setItem("theme",x)}catch(e){}applyTheme();obR()}
-function obNext(){if(OBS===2){const n=document.getElementById("obn");if(n&&n.value.trim()){PN=n.value.trim();try{localStorage.setItem("pname",PN)}catch(e){}}if(OBLV===1){lvOpen(l=>{OBLV=l?1:2;OBS=3;obR()});return}}OBS++;obR()}
+function obNext(){if(OBS===2){const n=document.getElementById("obn");if(n&&n.value.trim()){PN=n.value.replace(/[<>"&]/g,"").trim();try{localStorage.setItem("pname",PN)}catch(e){}}if(OBLV===1){lvOpen(l=>{OBLV=l?1:2;OBS=3;obR()});return}}OBS++;obR()}
 function obSnd(){try{play(P(),false)}catch(e){try{const a=new (window.AudioContext||window.webkitAudioContext)(),o=a.createOscillator(),g=a.createGain();o.frequency.value=440;g.gain.value=.2;o.connect(g);g.connect(a.destination);o.start();setTimeout(()=>o.stop(),600)}catch(_){}}}
 function obEnd(rem){try{localStorage.setItem("mq_ob","1");localStorage.setItem("mq_rem",rem?"1":"0")}catch(e){}
  const el=document.getElementById("ob");if(el){el.classList.add("out");setTimeout(()=>el.remove(),400)}
@@ -818,7 +818,7 @@ mict:{ar:"السماح باستخدام الميكروفون",en:"Allow micropho
 micb:{ar:"لنسمع صوتك ونقارنه بنغمات المقام ونعطيك تقييماً فورياً. الصوت يُعالَج على جهازك فقط ولا يُسجَّل ولا يُرسَل لأي مكان. سيظهر لك الآن طلب الإذن من النظام، اختر «سماح».",en:"So we can hear your voice, compare it with the maqam notes and give instant feedback. Audio is processed on your device only; it is never recorded or sent anywhere. Your system will now ask for permission: choose “Allow”.",id:"Agar kami bisa mendengar suaramu, membandingkannya dengan nada maqam, dan memberi umpan balik langsung. Audio hanya diproses di perangkatmu, tidak direkam atau dikirim. Sistem akan meminta izin: pilih “Izinkan”.",tr:"Sesini dinleyip makam notalarıyla karşılaştırmak ve anında geri bildirim vermek için. Ses yalnızca cihazında işlenir; kaydedilmez, gönderilmez. Sistem izin isteyecek: “İzin ver”i seç.",ur:"تاکہ ہم آپ کی آواز سن کر مقام کے سُروں سے ملائیں اور فوری رائے دیں۔ آواز صرف آپ کے آلے پر پروسیس ہوتی ہے، ریکارڈ یا ارسال نہیں ہوتی۔ اب سسٹم اجازت مانگے گا: «اجازت دیں» چنیں۔",fa:"تا صدایت را بشنویم، با نت‌های مقام مقایسه کنیم و بازخورد فوری بدهیم. صدا فقط روی دستگاه تو پردازش می‌شود و ضبط یا ارسال نمی‌شود. اکنون سیستم اجازه می‌خواهد: «اجازه» را بزن."},
 micg:{ar:"متابعة",en:"Continue",id:"Lanjut",tr:"Devam",ur:"جاری رکھیں",fa:"ادامه"},
 micn:{ar:"ليس الآن",en:"Not now",id:"Nanti",tr:"Şimdi değil",ur:"ابھی نہیں",fa:"حالا نه"},
-cont:{ar:"كمّل من حيث توقفت",en:"Continue where you left off",id:"Lanjutkan dari terakhir",tr:"Kaldığın yerden devam et",ur:"جہاں چھوڑا تھا وہیں سے",fa:"از جایی که ماندی ادامه بده"},
+cont:{ar:"أكمل من حيث توقفت",en:"Continue where you left off",id:"Lanjutkan dari terakhir",tr:"Kaldığın yerden devam et",ur:"جہاں چھوڑا تھا وہیں سے",fa:"از جایی که ماندی ادامه بده"},
 remt:{ar:"تذكير يومي",en:"Daily reminder",id:"Pengingat harian",tr:"Günlük hatırlatma",ur:"روزانہ یاد دہانی",fa:"یادآوری روزانه"},
 remon:{ar:"تشغيل",en:"On",id:"Aktif",tr:"Açık",ur:"آن",fa:"روشن"},remat:{ar:"وقت التذكير",en:"Reminder time",id:"Waktu pengingat",tr:"Hatırlatma saati",ur:"یاد دہانی کا وقت",fa:"ساعت یادآوری"},
 remoff:{ar:"إيقاف",en:"Off",id:"Mati",tr:"Kapalı",ur:"بند",fa:"خاموش"},
@@ -861,13 +861,46 @@ g4:{ar:"الدروس: أساسيات الموسيقى والمقامات بتم�
 g5:{ar:"الإعدادات: اللغة والمظهر والتذكير اليومي. وهنا تعيد الجولة أو اختبار المستوى.",en:"Settings: language, theme and the daily reminder. You can replay this tour or the placement test here."},
 g6:{ar:"جاهز؟ ابدأ من خطة اليوم 🎶",en:"Ready? Start with today's plan 🎶"},
 gnx:{ar:"التالي",en:"Next"},gsk:{ar:"تخطّي",en:"Skip"},gok:{ar:"ابدأ",en:"Start"}});
+/* ترجمات الاختبار والجولة + التقدّم */
+const XL={
+id:{lvt1:"Ikuti tes penempatan (8 soal)",lvt2:"Lewati — saya jelajahi sendiri",lvset:"Tingkat & tur",lvretake:"Ulangi tes penempatan",gredo:"Ulangi tur pengenalan",lvmain:"Maqam utama",lvsub:"Sub-maqam",lvsc:"Tangga nada",lvcl:"Rekaman",lvskip:"Lewati tes",lvh:"Tes penempatan",lvres:"Hasilmu",lvpro:"Luar biasa 🌟",lvmid:"Menengah 👍",lvbeg:"Pemula 🌱",lvpro_d:"Semua jawabanmu benar! Kamu langsung masuk ke rencana sub-maqam.",lvmid_d:"Tingkatmu bagus. Kita mulai dari solfeg, lalu rekaman utama maqam.",lvbeg_d:"Tidak apa-apa, semua orang mulai dari sini! Kita mulai dari tangga nada utama, selangkah demi selangkah.",lvgo:"Lanjut",g0:"Selamat datang di Maqami 🎶\nTur singkat tentang tombol dan cara memulai.",g1:"Rencana hari ini: latihan harian singkat yang membimbingmu selangkah demi selangkah. Ketuk untuk memulai.",g2:"Maqam: pilih maqam untuk mendengar tangga nadanya, menyanyikannya dengan mikrofon, dan mendengar rekamannya.",g3:"Kuis: latih telingamu mengenali maqam dari tangga nada atau rekaman.",g4:"Pelajaran: dasar musik dan maqam dengan latihan interaktif.",g5:"Pengaturan: bahasa, tampilan, dan pengingat harian. Tur dan tes penempatan bisa diulang di sini.",g6:"Siap? Mulai dari rencana hari ini 🎶",gnx:"Berikutnya",gsk:"Lewati",gok:"Mulai"},
+tr:{lvt1:"Seviye tespit sınavına gir (8 soru)",lvt2:"Atla — kendim keşfederim",lvset:"Seviye ve tur",lvretake:"Seviye sınavını tekrarla",gredo:"Tanıtım turunu tekrarla",lvmain:"Ana makamlar",lvsub:"Alt makamlar",lvsc:"Diziler",lvcl:"Kayıtlar",lvskip:"Sınavı atla",lvh:"Seviye tespit sınavı",lvres:"Sonucun",lvpro:"Mükemmel 🌟",lvmid:"Orta 👍",lvbeg:"Başlangıç 🌱",lvpro_d:"Tüm soruları doğru yanıtladın! Seni doğrudan alt makam planına alıyoruz.",lvmid_d:"Seviyen iyi. Solfejle, ardından makamın ana kayıtlarıyla başlayacağız.",lvbeg_d:"Sorun değil, herkes buradan başlar! Ana dizilerle adım adım başlayacağız.",lvgo:"Devam",g0:"Maqami'ye hoş geldin 🎶\nDüğmeler ve nasıl başlanacağı hakkında kısa bir tur.",g1:"Bugünün planı: seni adım adım yönlendiren kısa günlük çalışma. Başlamak için dokun.",g2:"Makamlar: bir makam seç; dizisini dinle, mikrofonla söyle ve kayıtlarını dinle.",g3:"Sınavlar: kulağını makamı diziden veya kayıttan tanımaya alıştır.",g4:"Dersler: etkileşimli alıştırmalarla müzik ve makam temelleri.",g5:"Ayarlar: dil, görünüm ve günlük hatırlatma. Turu ve seviye sınavını burada tekrarlayabilirsin.",g6:"Hazır mısın? Bugünün planıyla başla 🎶",gnx:"İleri",gsk:"Atla",gok:"Başla"},
+ur:{lvt1:"درجہ جانچنے کا امتحان دیں (8 سوال)",lvt2:"چھوڑیں — میں خود دیکھوں گا",lvset:"درجہ اور تعارف",lvretake:"درجے کا امتحان دوبارہ دیں",gredo:"تعارفی دورہ دوبارہ دیکھیں",lvmain:"اصل مقامات",lvsub:"ذیلی مقامات",lvsc:"سلم",lvcl:"کلپس",lvskip:"امتحان چھوڑیں",lvh:"درجے کا امتحان",lvres:"آپ کا نتیجہ",lvpro:"بہترین 🌟",lvmid:"درمیانہ 👍",lvbeg:"نیا 🌱",lvpro_d:"آپ کے تمام جواب درست ہیں! ہم آپ کو سیدھا ذیلی مقامات کے منصوبے پر لے جائیں گے۔",lvmid_d:"آپ کا درجہ اچھا ہے۔ ہم سولفیج سے، پھر مقام کے اصل کلپس سے شروع کریں گے۔",lvbeg_d:"کوئی بات نہیں، سب یہیں سے شروع کرتے ہیں! ہم اصل سلموں سے قدم بہ قدم شروع کریں گے۔",lvgo:"جاری رکھیں",g0:"مقامی میں خوش آمدید 🎶\nبٹنوں اور آغاز کا مختصر تعارف۔",g1:"آج کا منصوبہ: روزانہ کی مختصر مشق جو قدم بہ قدم رہنمائی کرتی ہے۔ شروع کرنے کے لیے ٹیپ کریں۔",g2:"مقامات: کوئی مقام چنیں، اس کا سلم سنیں، مائیکروفون کے ساتھ گائیں اور اس کے کلپس سنیں۔",g3:"امتحانات: سلم یا کلپ سے مقام پہچاننے کے لیے کان کی تربیت کریں۔",g4:"اسباق: موسیقی اور مقامات کی بنیادیں، انٹرایکٹو مشقوں کے ساتھ۔",g5:"سیٹنگز: زبان، ظاہری شکل اور روزانہ یاد دہانی۔ تعارف اور درجے کا امتحان یہاں دوبارہ کر سکتے ہیں۔",g6:"تیار ہیں؟ آج کے منصوبے سے شروع کریں 🎶",gnx:"اگلا",gsk:"چھوڑیں",gok:"شروع کریں"},
+fa:{lvt1:"آزمون تعیین سطح (۸ سؤال)",lvt2:"رد کردن — خودم شروع می‌کنم",lvset:"سطح و راهنما",lvretake:"تکرار آزمون تعیین سطح",gredo:"تکرار تور راهنما",lvmain:"مقام‌های اصلی",lvsub:"مقام‌های فرعی",lvsc:"گام‌ها",lvcl:"قطعه‌ها",lvskip:"رد کردن آزمون",lvh:"آزمون تعیین سطح",lvres:"نتیجهٔ تو",lvpro:"عالی 🌟",lvmid:"متوسط 👍",lvbeg:"مبتدی 🌱",lvpro_d:"به همهٔ سؤال‌ها درست پاسخ دادی! مستقیم به برنامهٔ مقام‌های فرعی می‌روی.",lvmid_d:"سطحت خوب است. از سولفژ و سپس قطعه‌های اصلی مقام شروع می‌کنیم.",lvbeg_d:"اشکالی ندارد، همه از اینجا شروع می‌کنند! از گام‌های اصلی قدم به قدم شروع می‌کنیم.",lvgo:"ادامه",g0:"به مقامی خوش آمدی 🎶\nآشنایی کوتاه با دکمه‌ها و روش شروع.",g1:"برنامهٔ امروز: تمرین کوتاه روزانه که قدم به قدم راهنمایی‌ات می‌کند. برای شروع بزن.",g2:"مقام‌ها: مقامی را انتخاب کن، گامش را بشنو، با میکروفون بخوان و قطعه‌هایش را گوش کن.",g3:"آزمون‌ها: گوشت را برای شناختن مقام از گام یا قطعه تمرین بده.",g4:"درس‌ها: مبانی موسیقی و مقام با تمرین‌های تعاملی.",g5:"تنظیمات: زبان، ظاهر و یادآوری روزانه. تور و آزمون سطح را می‌توانی اینجا تکرار کنی.",g6:"آماده‌ای؟ از برنامهٔ امروز شروع کن 🎶",gnx:"بعدی",gsk:"رد کردن",gok:"شروع"}};
+for(const l in XL)for(const k in XL[l])if(XT[k])XT[k][l]=XL[l][k];
+Object.assign(XT,{
+pg_t:{ar:"تقدّمي",en:"My progress",id:"Kemajuanku",tr:"İlerlemem",ur:"میری پیش رفت",fa:"پیشرفت من"},
+pg_s:{ar:"دقتك في كل مقام، من الأضعف إلى الأقوى",en:"Your accuracy per maqam, weakest first",id:"Ketepatanmu per maqam, dari yang terlemah",tr:"Makam başına doğruluğun, en zayıftan başlayarak",ur:"ہر مقام میں آپ کی درستگی، کمزور ترین پہلے",fa:"دقت تو در هر مقام، از ضعیف‌ترین"},
+pg_n:{ar:"أجب عن بعض الاختبارات وستظهر نتائجك هنا.",en:"Take a few quizzes and your results will appear here.",id:"Kerjakan beberapa kuis dan hasilnya akan muncul di sini.",tr:"Birkaç sınav çöz, sonuçların burada görünecek.",ur:"چند امتحانات دیں، نتائج یہاں نظر آئیں گے۔",fa:"چند آزمون بده تا نتایجت اینجا نشان داده شود."},
+pg_a:{ar:"الدقة العامة",en:"Overall accuracy",id:"Ketepatan keseluruhan",tr:"Genel doğruluk",ur:"مجموعی درستگی",fa:"دقت کلی"},
+pg_x:{ar:"أكثر ما تخلط بينه",en:"What you mix up most",id:"Yang paling sering tertukar",tr:"En çok karıştırdıkların",ur:"جنہیں آپ زیادہ ملا دیتے ہیں",fa:"آنچه بیشتر اشتباه می‌گیری"}});
+let ST={};try{ST=JSON.parse(localStorage.getItem("mq_stats")||"{}")||{}}catch(e){}
+function stAdd(a,c){const s=ST[a.en]=ST[a.en]||{r:0,t:0,x:{}};s.t++;if(a===c)s.r++;else s.x[c.en]=(s.x[c.en]||0)+1;try{localStorage.setItem("mq_stats",JSON.stringify(ST))}catch(e){}}
+// سلم الاختبار يبدأ من درجة عشوائية حتى لا تكشف النغمة الأولى الجواب
+const atRoot=m=>Object.assign({},m,{root:[-4,-2,0,2,4][Math.floor(Math.random()*5)]});
+function pickNext(c){
+ let a=c.filter(x=>!score.u.includes(x));
+ if(!a.length){const l=score.u[score.u.length-1];score.u=[];a=c.filter(x=>x!==l);if(!a.length)a=c}
+ const w=a.map(x=>{const s=ST[x.en];return s&&s.t?1+3*(1-s.r/s.t):2});let z=Math.random()*w.reduce((p,v)=>p+v,0),i=0;
+ while(i<a.length-1&&(z-=w[i])>0)i++;
+ score.u.push(a[i]);return a[i]}
+function progPage(lb){
+ const R=ALL().filter(x=>ST[x.en]&&ST[x.en].t),ac=x=>ST[x.en].r/ST[x.en].t,pc=v=>ND(Math.round(v*100))+"%";
+ let h=`<div class="top"><button class="back" aria-label="back" onclick="goBack()"><svg viewBox="0 0 14 22" width="14" height="22" aria-hidden="true"><path d="M11.5 2.5 3 11l8.5 8.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>${lb}</div><h1>${xt("pg_t")}</h1>`;
+ if(!R.length)return h+`<div class="card note" style="text-align:center">${xt("pg_n")}</div>`;
+ const r=R.reduce((p,x)=>p+ST[x.en].r,0),n=R.reduce((p,x)=>p+ST[x.en].t,0),X={};
+ R.forEach(x=>{const e=ST[x.en].x;for(const k in e){const y=ALL().find(z=>z.en===k);if(!y)continue;const id=[x.en,k].sort().join("|");(X[id]=X[id]||{a:x,b:y,n:0}).n+=e[k]}});
+ const top=Object.values(X).sort((a,b)=>b.n-a.n).slice(0,3);
+ h+=`<p class="sub">${xt("pg_s")}</p><div class="card" style="text-align:center"><div class="sc">${xt("pg_a")}</div><div style="font-size:46px;color:var(--gold)">${pc(r/n)}</div><div class="sc">${ND(r)} / ${ND(n)}</div></div>`;
+ if(top.length)h+=`<h3>${xt("pg_x")}</h3><div class="card">${top.map((o,i)=>`<div class="ir"${i?"":' style="border:0"'}><b>${mn(o.a)} ↔ ${mn(o.b)}</b><span>${ND(o.n)}×</span></div>`).join("")}</div>`;
+ return h+`<div class="card" style="margin-top:14px">${R.sort((a,b)=>ac(a)-ac(b)).map(x=>`<div class="ir" style="border:0;padding-bottom:2px"><b>${mn(x)}</b><span>${pc(ac(x))} · ${ND(ST[x.en].r)}/${ND(ST[x.en].t)}</span></div><div class="lvbar"><i style="width:${ac(x)*100}%"></i></div>`).join("")}</div>`}
 let LVQ=null;
 function lvStopAudio(){stopAll()}
 function lvBuild(){
  const ul=x=>!lockedX(x),subs=MAIN.flatMap(m=>m.subs),tiers={main:MAIN.filter(ul),sub:subs.filter(ul)};
  const mk=(kind,tier,n)=>{const pool=tiers[tier],cand=kind==="c"?pool.filter(x=>cf(x,"c").length):pool;
   return sh(cand).slice(0,n).map(a=>{const c=kind==="c"?cf(a,"c"):null;
-   return {kind,tier,ans:a,opts:sh([a,...sh(pool.filter(x=>x!==a)).slice(0,3)]),clip:c?c[Math.floor(Math.random()*c.length)]:null}})};
+   return {kind,tier,ans:a,sc:atRoot(a),opts:sh([a,...sh(pool.filter(x=>x!==a)).slice(0,3)]),clip:c?c[Math.floor(Math.random()*c.length)]:null}})};
  return [...mk("s","main",2),...mk("c","main",2),...mk("s","sub",2),...mk("c","sub",2)]}
 function lvOpen(cb){
  lvStopAudio();let el=document.getElementById("lv");if(el)el.remove();
@@ -879,8 +912,8 @@ function lvR(){const el=document.getElementById("lv");if(!el||!LVQ)return;const 
  if(Q.i>=n){const lv=lvLevel(),gs=[["main","s"],["main","c"],["sub","s"],["sub","c"]].map(([a,b])=>{const tot=Q.qs.filter(q=>q.tier===a&&q.kind===b).length;return tot?`<div class="lvr"><span>${xt(a==="main"?"lvmain":"lvsub")} · ${xt(b==="s"?"lvsc":"lvcl")}</span><b>${ND(Q.g[a+b]||0)} / ${ND(tot)}</b></div>`:""}).join("");
   el.innerHTML=`<div class="obin"><div class="lvg">${xt("lvres")}</div><div class="lvbig">${ND(Q.r)} / ${ND(n)}</div><h2>${xt("lv"+lv)}</h2><p class="lvd">${xt("lv"+lv+"_d")}</p><div class="lvrs">${gs}</div><button class="obgo" onclick="lvEnd(1)">${xt("lvgo")}</button></div>`;return}
  const q=Q.qs[Q.i];
- el.innerHTML=`<div class="obin"><div class="lvg">${xt("lvh")} · ${ND(Q.i+1)} / ${ND(n)}</div><div class="lvbar"><i style="width:${Q.i/n*100}%"></i></div><div class="lvg lvg2">${xt(q.tier==="main"?"lvmain":"lvsub")} · ${xt(q.kind==="s"?"lvsc":"lvcl")}</div><h2>${t(q.kind==="s"?"qsq":"qcq")}</h2>${q.kind==="s"?`<button class="obs" style="margin-bottom:16px" onclick="play(LVQ.qs[LVQ.i].ans)">${t("playq")}</button>`:`<div id="lvpl" class="lvpl"></div>`}<div class="obg one">${q.opts.map((o,k)=>`<button class="obc" data-k="${k}" onclick="lvPick(${k})">${mn(o)}</button>`).join("")}</div><button class="obgo" id="lvnx" style="display:none" onclick="LVQ.i++;lvR()">${Q.i+1>=n?t("finish"):t("next")}</button><button class="obk" onclick="lvEnd(0)">${xt("lvskip")}</button></div>`;
- if(q.kind==="s")setTimeout(()=>{if(LVQ&&LVQ.qs[LVQ.i]===q)play(q.ans)},250);
+ el.innerHTML=`<div class="obin"><div class="lvg">${xt("lvh")} · ${ND(Q.i+1)} / ${ND(n)}</div><div class="lvbar"><i style="width:${Q.i/n*100}%"></i></div><div class="lvg lvg2">${xt(q.tier==="main"?"lvmain":"lvsub")} · ${xt(q.kind==="s"?"lvsc":"lvcl")}</div><h2>${t(q.kind==="s"?"qsq":"qcq")}</h2>${q.kind==="s"?`<button class="obs" style="margin-bottom:16px" onclick="play(LVQ.qs[LVQ.i].sc)">${t("playq")}</button>`:`<div id="lvpl" class="lvpl"></div>`}<div class="obg one">${q.opts.map((o,k)=>`<button class="obc" data-k="${k}" onclick="lvPick(${k})">${mn(o)}</button>`).join("")}</div><button class="obgo" id="lvnx" style="display:none" onclick="LVQ.i++;lvR()">${Q.i+1>=n?t("finish"):t("next")}</button><button class="obk" onclick="lvEnd(0)">${xt("lvskip")}</button></div>`;
+ if(q.kind==="s")setTimeout(()=>{if(LVQ&&LVQ.qs[LVQ.i]===q)play(q.sc)},250);
  else{const sg=(q.clip.seg&&q.clip.seg[q.ans.en])||[0,0];mountPlayer(document.getElementById("lvpl"),q.clip.src,true,null,sg[1]||(/أذان|adhan/i.test(q.clip.t)?40:0),sg[0])}}
 function lvPick(k){const Q=LVQ;if(!Q||Q.done)return;Q.done=true;const q=Q.qs[Q.i],ok=q.opts[k]===q.ans;
  if(ok){Q.r++;Q.g[q.tier+q.kind]=(Q.g[q.tier+q.kind]||0)+1}
@@ -889,7 +922,7 @@ function lvPick(k){const Q=LVQ;if(!Q||Q.done)return;Q.done=true;const q=Q.qs[Q.i
 function lvEnd(done){lvStopAudio();const Q=LVQ,el=document.getElementById("lv");let lv=null;
  if(done&&Q){lv=lvLevel();try{localStorage.setItem("mq_lvl",lv)}catch(e){}}
  if(el){el.classList.add("out");setTimeout(()=>el.remove(),400)}LVQ=null;if(Q&&Q.cb)Q.cb(lv)}
-function lvAfterSet(l){if(!l)return;PLM={fi:null,done:[],all:(PLM&&PLM.all)||[],shown:ymd(),pick:0};planSave();S.view="splash";render();window.scrollTo(0,0);setTimeout(()=>{try{planOpen()}catch(e){}},250)}
+function lvAfterSet(l){if(!l)return;PLM={fi:null,done:[],all:(PLM&&PLM.all)||[],shown:ymd(),pick:0,sv:planKeep()};planSave();S.view="splash";render();window.scrollTo(0,0);setTimeout(()=>{try{planOpen()}catch(e){}},250)}
 /* --- الجولة --- */
 const GST=[{k:"g0"},{k:"g1",sel:".plh"},{k:"g2",sel:"#nav .nb:nth-child(1)"},{k:"g3",sel:"#nav .nb:nth-child(2)"},{k:"g4",sel:"#nav .nb:nth-child(3)"},{k:"g5",sel:"#nav .nb:nth-child(4)"},{k:"g6"}];
 let GI=0,GCB=null;
@@ -962,10 +995,12 @@ function planOpen(){
  if(PLM.fi==null)PLSEL=0;PLM.shown=ymd();PLM.pick=0;planSave();planR();
 }
 function planClose(){const el=document.getElementById("plan");if(!el)return;el.classList.add("out");setTimeout(()=>{el.remove();if(S.view==="splash")render()},340)}
-function planStart(i){if(lockedF(i)){planClose();showPay();return}PLM={fi:i,done:[],all:(PLM&&PLM.all)||[],shown:ymd(),pick:0,lv:(()=>{try{return localStorage.getItem("mq_lvl")||"beg"}catch(e){return "beg"}})()};planSave();planR()}
+// تقدّم كل عائلة محفوظ لوحده (sv)، فتغيير العائلة لا يمسح الأيام المنجزة
+function planKeep(){const p=PLM||{},sv=Object.assign({},p.sv);if(p.fi!=null)sv[p.fi+"_"+(p.lv||"beg")]=p.done||[];return sv}
+function planStart(i,re){if(lockedF(i)){planClose();showPay();return}const sv=planKeep(),lv=(()=>{try{return localStorage.getItem("mq_lvl")||"beg"}catch(e){return "beg"}})(),o=re?null:sv[i+"_"+lv];PLM={fi:i,done:o&&o.length<PLEN({lv})?o:[],all:(PLM&&PLM.all)||[],shown:ymd(),pick:0,lv,sv};planSave();planR()}
 function planDone(){const I=planInfo();if(!I||I.td)return;PLM.done.push(I.today);PLM.all=[...new Set([...(PLM.all||[]),I.today])];planSave();planR()}
 function planNext(){planStart((PLM.fi+1)%MAIN.length)}
-function planRedo(){planStart(PLM.fi)}
+function planRedo(){planStart(PLM.fi,true)}
 function planTask(){
  const I=planInfo();if(!I)return;const tk=PTK(I);
  const el=document.getElementById("plan");if(el)el.remove();
@@ -1044,10 +1079,10 @@ function mountWidgets(){document.querySelectorAll(".wg[data-w]").forEach(el=>{co
 const $=s=>document.getElementById(s);
 const A=$("app");
 const sh=a=>[...a].sort(()=>Math.random()-.5);
-const DEPTH={splash:0,home:1,lmenu:1,qmenu:1,lessons:2,qsel:2,set:1,d:3,lesson:3,qpick:3,quiz:4,clip:4};
+const DEPTH={splash:0,home:1,lmenu:1,qmenu:1,lessons:2,qsel:2,prog:2,set:1,d:3,lesson:3,qpick:3,quiz:4,clip:4};
 let LASTV="splash",SKIPANIM=false;
 
-const NAVMAP={home:0,d:0,clip:0,qmenu:1,qpick:1,lmenu:2,lessons:2,set:3};
+const NAVMAP={home:0,d:0,clip:0,qmenu:1,qsel:1,prog:1,qpick:1,lesson:2,lmenu:2,lessons:2,set:3};
 function navGo(i){if(i===3){openSet();return}const v=["home","qmenu","lmenu"][i];S.view=v;render();try{window.scrollTo({top:0})}catch(e){}}
 function navR(){let n=document.getElementById("nav");if(!n){n=document.createElement("div");n.id="nav";document.body.appendChild(n)}
  const v=S.view,hide=v==="quiz",act=NAVMAP[v],ic=[
@@ -1066,7 +1101,7 @@ function render0(){
  stopSing();SG.done=false;if(history.state&&history.state.r===0&&S.view!=="splash")history.pushState({r:1},"");
  const d=document.documentElement;d.lang=L;d.dir=RTL()?"rtl":"ltr";
  const lb=`<button class="hb" onclick="openSet()" aria-label="${t("settings")}"><svg viewBox="0 0 30 22" width="30" height="22" fill="none" stroke="var(--gold)" stroke-width="2.6" stroke-linecap="round"><path d="M3 6h24"/><path d="M3 16h15"/></svg></button>`;
- if(S.view==="set"){A.innerHTML=`<div class="top"><button class="back" onclick="backNav()">${t("back")}</button><span></span></div><h1>${t("settings")}</h1><div class="card setp">${setBody()}</div>`;return}
+ if(S.view==="set"){A.innerHTML=`<div class="top"><button class="back" aria-label="back" onclick="backNav()"><svg viewBox="0 0 14 22" width="14" height="22" aria-hidden="true"><path d="M11.5 2.5 3 11l8.5 8.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span></span></div><h1>${t("settings")}</h1><div class="card setp">${setBody()}</div>`;return}
  if(S.view==="splash"){
   const co=`<svg viewBox="0 0 90 90" fill="none" stroke="var(--gold)" stroke-width="1.6"><path d="M4 86V20Q4 4 20 4H86"/><path d="M14 86V28Q14 14 28 14H86" opacity=".55"/><path d="M26 26l8 8-8 8-8-8z" fill="var(--gold)"/><circle cx="50" cy="9" r="2.5" fill="var(--gold)"/><circle cx="9" cy="50" r="2.5" fill="var(--gold)"/></svg>`;
   const rg=c=>`<svg class="rg ${c}" viewBox="0 0 200 200" fill="none" stroke="var(--gold)" stroke-width="1.2"><rect x="45" y="45" width="110" height="110"/><rect x="45" y="45" width="110" height="110" transform="rotate(45 100 100)"/><circle cx="100" cy="100" r="95" stroke-dasharray="1 7" stroke-width="2.5"/><circle cx="100" cy="100" r="84" opacity=".5"/></svg>`;
@@ -1076,43 +1111,44 @@ function render0(){
   <p class="sub tg">${t("tag")}</p>${PN?`<p class="sub" style="color:var(--gold)">${t("hello")} ${PN} 👋</p>`:""}
   ${planHero()}${lastCard()}</div>`;
   return}
- if(S.view==="clip"){const m=P(),cl=clips(m),c=cl[S.ck],nb=m.clips.length;A.innerHTML=`<div class="top"><button class="back" onclick="S.view='d';S.seg='listen';render()">${t("back")}</button>${lb}</div><h1 style="font-size:26px">${c.t}</h1><p class="sub">${mn(m)}</p><div class="card"><div id="pl"></div></div>${S.ck>=nb?`<button class="opt" onclick="S.view='d';S.seg='listen';delClip(${S.ck-nb})">${t("cdel")}</button>`:""}`;mountPlayer($("pl"),c.src,false,c.marks);return}
- if(S.view==="lmenu"){A.innerHTML=`<div class="top"><button class="back" onclick="S.view='splash';render()">${t("back")}</button>${lb}</div><h1>${t("lessons")}</h1><div class="grid" style="grid-template-columns:1fr"><div class="card mc row" style="opacity:.55"><div><b>🔒 ${t("course")}</b><span>${t("soon")}</span></div></div><div class="card mc row" onclick="S.view='lessons';render()"><div><b>🎼 ${t("theory")}</b><span>${LESSONS.length} ${t("lessonsn")}</span></div><i class="chev">${RTL()?"‹":"›"}</i></div></div>`;return}
- if(S.view==="lessons"){const i=L==="ar"?0:1;A.innerHTML=`<div class="top"><button class="back" onclick="S.view='lmenu';render()">${t("back")}</button>${lb}</div><h1>${t("theory")}</h1><div class="grid" style="grid-template-columns:1fr">${LESSONS.map((x,k)=>`<div class="card mc${lockedL(k)?" lock":""}" style="text-align:start" onclick="${lockedL(k)?"showPay()":`S.ls=${k};S.view='lesson';render();window.scrollTo(0,0)`}"><b style="font-size:19px">${lockedL(k)?LKI:""}${k+1}. ${x.t[i]}</b></div>`).join("")}</div>`;return}
- if(S.view==="lesson"){if(lockedL(S.ls)){S.view="lessons";render();showPay();return}const i=L==="ar"?0:1,x=LESSONS[S.ls];A.innerHTML=`<div class="top"><button class="back" onclick="S.view='lessons';render()">${t("back")}</button>${lb}</div><h1 style="font-size:26px">${S.ls+1}. ${x.t[i]}</h1><div class="card lb">${x.b[i]}</div>${(LW[S.ls]||[]).map(w=>`<div class="card wg" data-w="${w}"></div>`).join("")}${S.ls<LESSONS.length-1?`<button class="btn g" onclick="S.ls++;render();window.scrollTo(0,0)">${t("lnext")}</button>`:""}`;mountWidgets();return}
+ if(S.view==="clip"){const m=P(),cl=clips(m),c=cl[S.ck],nb=m.clips.length;A.innerHTML=`<div class="top"><button class="back" aria-label="back" onclick="S.view='d';S.seg='listen';render()"><svg viewBox="0 0 14 22" width="14" height="22" aria-hidden="true"><path d="M11.5 2.5 3 11l8.5 8.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>${lb}</div><h1 style="font-size:26px">${c.t}</h1><p class="sub">${mn(m)}</p><div class="card"><div id="pl"></div></div>${S.ck>=nb?`<button class="opt" onclick="S.view='d';S.seg='listen';delClip(${S.ck-nb})">${t("cdel")}</button>`:""}`;mountPlayer($("pl"),c.src,false,c.marks);return}
+ if(S.view==="lmenu"){A.innerHTML=`<div class="top"><button class="back" aria-label="back" onclick="S.view='splash';render()"><svg viewBox="0 0 14 22" width="14" height="22" aria-hidden="true"><path d="M11.5 2.5 3 11l8.5 8.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>${lb}</div><h1>${t("lessons")}</h1><div class="grid" style="grid-template-columns:1fr"><div class="card mc row" style="opacity:.55"><div><b>🔒 ${t("course")}</b><span>${t("soon")}</span></div></div><div class="card mc row" onclick="S.view='lessons';render()"><div><b>🎼 ${t("theory")}</b><span>${LESSONS.length} ${t("lessonsn")}</span></div><i class="chev">${RTL()?"‹":"›"}</i></div></div>`;return}
+ if(S.view==="lessons"){const i=L==="ar"?0:1;A.innerHTML=`<div class="top"><button class="back" aria-label="back" onclick="S.view='lmenu';render()"><svg viewBox="0 0 14 22" width="14" height="22" aria-hidden="true"><path d="M11.5 2.5 3 11l8.5 8.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>${lb}</div><h1>${t("theory")}</h1><div class="grid" style="grid-template-columns:1fr">${LESSONS.map((x,k)=>`<div class="card mc${lockedL(k)?" lock":""}" style="text-align:start" onclick="${lockedL(k)?"showPay()":`S.ls=${k};S.view='lesson';render();window.scrollTo(0,0)`}"><b style="font-size:19px">${lockedL(k)?LKI:""}${k+1}. ${x.t[i]}</b></div>`).join("")}</div>`;return}
+ if(S.view==="lesson"){if(lockedL(S.ls)){S.view="lessons";render();showPay();return}const i=L==="ar"?0:1,x=LESSONS[S.ls];A.innerHTML=`<div class="top"><button class="back" aria-label="back" onclick="S.view='lessons';render()"><svg viewBox="0 0 14 22" width="14" height="22" aria-hidden="true"><path d="M11.5 2.5 3 11l8.5 8.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>${lb}</div><h1 style="font-size:26px">${S.ls+1}. ${x.t[i]}</h1><div class="card lb">${x.b[i]}</div>${(LW[S.ls]||[]).map(w=>`<div class="card wg" data-w="${w}"></div>`).join("")}${S.ls<LESSONS.length-1?`<button class="btn g" onclick="S.ls++;render();window.scrollTo(0,0)">${t("lnext")}</button>`:""}`;mountWidgets();return}
  if(S.view==="qpick"){
   const pk=S.pk||{k:"s",sub:false},sel=S.sel||(S.sel=new Set(ALL())),okc=x=>pk.k==="s"||cf(x,pk.k).length>0;
   const list=MAIN.flatMap(m=>[m,...(pk.sub?m.subs:[])]);const cnt=list.filter(x=>sel.has(x)&&okc(x)).length,ok=cnt>=2;
   const chip=(x,i,j,big)=>`<button class="pk ${big?"big ":""}${sel.has(x)?"on":""} ${okc(x)?"":"dis"}${lockedF(i)?" lk":""}" onclick="togSel(${i},${j})">${lockedF(i)?LKI:""}${mn(x)}</button>`;
-  A.innerHTML=`<div class="top"><button class="back" onclick="S.view='${pk.k!=="l"?"qsel":"qmenu"}';render()">${t("back")}</button>${lb}</div><h1>${t(pk.k==="s"?"allqs":pk.k==="l"?"allql":"allqc")}</h1><p class="sub">${t("pickt")}</p>
+  A.innerHTML=`<div class="top"><button class="back" aria-label="back" onclick="S.view='${pk.k!=="l"?"qsel":"qmenu"}';render()"><svg viewBox="0 0 14 22" width="14" height="22" aria-hidden="true"><path d="M11.5 2.5 3 11l8.5 8.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>${lb}</div><h1>${t(pk.k==="s"?"allqs":pk.k==="l"?"allql":"allqc")}</h1><p class="sub">${t("pickt")}</p>
   <div class="pkw"><div class="pkh"><button onclick="selAll(true)">${t("pall")}</button><button onclick="selAll(false)">${t("pnone")}</button></div>
   <div class="pkg">${MAIN.map((m,i)=>{const sb=pk.sub&&m.subs.length;return `<div class="card pkf${sb||(i===MAIN.length-1&&MAIN.length%2)?" full":""}">${chip(m,i,-1,true)}${sb?`<div class="ch">${m.subs.map((x,j)=>chip(x,i,j,false)).join("")}</div>`:""}</div>`}).join("")}</div>
   ${pk.k!=="s"?`<p class="note">${t("pnoclip")}</p>`:""}
   <p class="sc" style="margin-top:16px;text-align:center">${t("pcnt")} ${cnt}${ok?"":" · "+t("pneed")}</p>
   <button class="btn g" ${ok?"":'disabled style="opacity:.45"'} onclick="${ok?`openQ('${pk.k}',${pk.sub})`:""}">${t("pstart")}</button></div>`;return}
- if(S.view==="qsel"){A.innerHTML=`<div class="top"><button class="back" onclick="S.view='qmenu';render()">${t("back")}</button>${lb}</div><h1>${t(S.qsk==="c"?"allqc":"allqs")}</h1><div class="grid" style="grid-template-columns:1fr"><div class="card mc" onclick="pickQ('${S.qsk==="c"?"c":"s"}',false)"><b>${t("qmain")}</b></div><div class="card mc" onclick="pickQ('${S.qsk==="c"?"c":"s"}',true)"><b>${t("qboth")}</b></div></div>`;return}
- if(S.view==="qmenu"){A.innerHTML=`<div class="top"><button class="back" onclick="S.view='splash';render()">${t("back")}</button>${lb}</div><h1>${t("tq")}</h1><div class="grid" style="grid-template-columns:1fr"><div class="card mc" onclick="S.qsk='s';S.view='qsel';render()"><b>🎵 ${t("allqs")}</b></div><div class="card mc" onclick="pickQ('l')"><b>🎼 ${t("allql")}</b></div><div class="card mc" onclick="S.qsk='c';S.view='qsel';render()"><b>🎧 ${t("allqc")}</b></div></div>`;return}
+ if(S.view==="qsel"){A.innerHTML=`<div class="top"><button class="back" aria-label="back" onclick="S.view='qmenu';render()"><svg viewBox="0 0 14 22" width="14" height="22" aria-hidden="true"><path d="M11.5 2.5 3 11l8.5 8.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>${lb}</div><h1>${t(S.qsk==="c"?"allqc":"allqs")}</h1><div class="grid" style="grid-template-columns:1fr"><div class="card mc" onclick="pickQ('${S.qsk==="c"?"c":"s"}',false)"><b>${t("qmain")}</b></div><div class="card mc" onclick="pickQ('${S.qsk==="c"?"c":"s"}',true)"><b>${t("qboth")}</b></div></div>`;return}
+ if(S.view==="prog"){A.innerHTML=progPage(lb);return}
+ if(S.view==="qmenu"){A.innerHTML=`<div class="top"><button class="back" aria-label="back" onclick="S.view='splash';render()"><svg viewBox="0 0 14 22" width="14" height="22" aria-hidden="true"><path d="M11.5 2.5 3 11l8.5 8.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>${lb}</div><h1>${t("tq")}</h1><div class="grid" style="grid-template-columns:1fr"><div class="card mc" onclick="S.qsk='s';S.view='qsel';render()"><b>🎵 ${t("allqs")}</b></div><div class="card mc" onclick="pickQ('l')"><b>🎼 ${t("allql")}</b></div><div class="card mc" onclick="S.qsk='c';S.view='qsel';render()"><b>🎧 ${t("allqc")}</b></div><div class="card mc" onclick="S.view='prog';render();window.scrollTo(0,0)"><b>🎚 ${xt("pg_t")}</b></div></div>`;return}
  if(S.view==="home"){
-  A.innerHTML=`<div class="top"><button class="back" onclick="S.view='splash';render()">${t("back")}</button>${lb}</div><h1>${t("tmaq")}</h1><p class="sub">${t("tag")}</p>
+  A.innerHTML=`<div class="top"><button class="back" aria-label="back" onclick="S.view='splash';render()"><svg viewBox="0 0 14 22" width="14" height="22" aria-hidden="true"><path d="M11.5 2.5 3 11l8.5 8.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>${lb}</div><h1>${t("tmaq")}</h1><p class="sub">${t("tag")}</p>
   <div class="grid" style="grid-template-columns:1fr">${MAIN.map((m,i)=>`<div class="card mc row${lockedF(i)?" lock":""}" onclick="openM(${i},-1)"><div><b>${lockedF(i)?LKI:""}${PFN(m)}</b><span>${mo(m)}${m.subs.length?" · "+m.subs.length+" "+t("sub"):""}</span></div><i class="chev">${RTL()?"‹":"›"}</i></div>`).join("")}</div>
   <p class="note">${t("flow")}</p>`;
   return;
  }
- if(S.view==="quiz"){A.innerHTML=`<div class="top"><button class="back" onclick="S.view='qpick';render()">${t("back")}</button>${lb}</div><h1>${t(S.qk==="s"?"allqs":S.qk==="l"?"allql":"allqc")}</h1><div id="qa"></div>`;setTimeout(()=>startQ(S.qk),0);return}
+ if(S.view==="quiz"){A.innerHTML=`<div class="top"><button class="back" aria-label="back" onclick="S.view='qpick';render()"><svg viewBox="0 0 14 22" width="14" height="22" aria-hidden="true"><path d="M11.5 2.5 3 11l8.5 8.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>${lb}</div><h1>${t(S.qk==="s"?"allqs":S.qk==="l"?"allql":"allqc")}</h1><div id="qa"></div>`;setTimeout(()=>startQ(S.qk),0);return}
  const m=P(),par=MAIN[S.i];
  let body="";
  if(S.seg==="scale"||S.seg==="sing"){
   body=`<div class="st">${m.nt.map((x,i)=>`<div class="nw" style="margin-bottom:${i*24}px">${i===spl(m)?`<small class="hs">★ ${t("hass")}</small>`:""}<div class="nc"><div class="n" id="n${i}" onclick="playNote(${i})">${nm(x)}</div>${i<m.iv.length?`<small class="iv">${IV(m.iv[i])}</small>`:""}</div></div>`).join("")}</div>
   ${brackets(m)}`+(S.seg==="sing"?`<div id="sgbox"></div>`:`${playBtns(m)}`+infoCard(m)+`<p class="note">${t("tap")}<br>${t("sym")}<br>${t("leg2")}</p>`);
  }else if(S.seg==="qz"){body=`<div class="grid" style="grid-template-columns:1fr"><div class="card mc" onclick="S.seg='qs';render()"><b>🎵 ${t("qs")}</b></div><div class="card mc" onclick="S.seg='qc';render()"><b>🎧 ${t("qc")}</b></div></div>`}
- else if(S.seg==="qs"){body=`<button class="back" onclick="S.seg='qz';render()">${t("back")}</button><div id="qa"></div>`;setTimeout(()=>startQ("s"),0);}
+ else if(S.seg==="qs"){body=`<div id="qa"></div>`;setTimeout(()=>startQ("s"),0);}
  else if(S.seg==="listen"){
   const cl=clips(m),nb=m.clips.length;
   body=(cl.length?cl.map((c,k)=>`${clipRow(c,k)}`).join(""):`<div class="card note">${t("noclips")}</div>`);
- }else{body=`<button class="back" onclick="S.seg='qz';render()">${t("back")}</button><div id="qa"></div>`;setTimeout(()=>startQ(S.seg==="ql"?"l":"c"),0);}
+ }else{body=`<div id="qa"></div>`;setTimeout(()=>startQ(S.seg==="ql"?"l":"c"),0);}
  let subs="";
  if(S.j<0)subs=`<h3>${t("subs")}</h3>`+((m.subs.length||ytTile(m))?`<div class="grid">${m.subs.map((x,k)=>`<div class="card mc" onclick="openM(${S.i},${k})"><b>${mn(x)}</b><span>${mo(x)}</span></div>`).join("")}${ytTile(m)}</div>`:`<div class="card note">${t("nosubs")}</div>`);
- A.innerHTML=`<div class="top"><button class="back" onclick="${S.j<0?"S.view='home'":"S.j=-1;S.seg='scale'"};render()">${t("back")}</button>${lb}</div><h1>${mn(m)}</h1><p class="sub">${mo(m)}${S.j>=0?" · "+t("from")+mn(par):""}</p>
+ A.innerHTML=`<div class="top"><button class="back" aria-label="back" onclick="goBack()"><svg viewBox="0 0 14 22" width="14" height="22" aria-hidden="true"><path d="M11.5 2.5 3 11l8.5 8.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>${lb}</div><h1>${mn(m)}</h1><p class="sub">${mo(m)}${S.j>=0?" · "+t("from")+mn(par):""}</p>
  <div class="seg s4">${[["scale","scale"],["listen","listen"],["sing","singtab"],["qz","tq"]].map(([k,l])=>`<button class="${(k==="qz"?["qz","qs","qc","ql"].includes(S.seg):S.seg===k)?"on":""}" onclick="S.seg='${k}';render()">${t(l)}</button>`).join("")}</div>${body}${subs}`;
  if(S.seg==="sing")sgRender();
 }
@@ -1120,7 +1156,7 @@ function openQ(k,sub){S.view="quiz";S.qk=k;S.qsub=!!sub;render();window.scrollTo
 function openM(i,j){if(lockedF(i)){showPay();return}S.fm=0;S.i=i;S.j=j;S.view="d";S.seg="scale";render();window.scrollTo(0,0)}
 let score={r:0,t:0};
 const QTOT=()=>S.view!=="quiz"?4:(S.qk==="s"&&!S.qsub?4:10);
-function startQ(kind){score={r:0,t:0};newQ(kind)}
+function startQ(kind){score={r:0,t:0,u:[]};newQ(kind)}
 function showResult(kind){
  const tot=QTOT(),r=score.r,p=Math.round(r/tot*100);
  const msg=p>=80?t("rgood"):p>=50?t("rmid"):t("rlow");
@@ -1136,20 +1172,20 @@ function newQ(kind){
  if(kind==="s"&&S.view!=="quiz"&&pool.length<2){$("qa").innerHTML=`<div class="card note">${t("nofam")}</div>`;return}
  if(kind!=="s"){cand=pool.filter(x=>cf(x,kind).length);
   if(cand.length<2){$("qa").innerHTML=`<div class="card note">${{ar:"يلزم مقاطع لمقامين على الأقل حتى يعمل اختبار المقاطع.",id:"Kuis rekaman butuh rekaman dari minimal dua maqam.",tr:"Kayıt sınavı için en az iki makamın kaydı gerekir.",ur:"کلپ امتحان کے لیے کم از کم دو مقامات کے کلپس درکار ہیں۔",fa:"آزمون قطعه دست‌کم به قطعه از دو مقام نیاز دارد."}[L]||"At least two maqamat need clips for the clip quiz."}</div>`;return}}
- const ans=cand[Math.floor(Math.random()*cand.length)];
+ const ans=pickNext(cand);
  const opts=sh([ans,...sh(cand.filter(x=>x!==ans)).slice(0,3)]);
  const ac=cf(ans,kind),clip=kind!=="s"?ac[Math.floor(Math.random()*ac.length)]:null;
- q={ans,pool,done:false};
+ q={ans,pool,done:false,sc:atRoot(ans)};const cq=q;
  $("qa").innerHTML=`<div class="card"><div class="sc">${t("qn")} ${score.t+1} / ${QTOT()} · ${t("score")} ${score.r}</div>
  <p style="text-align:center;font-size:18px">${t(kind==="s"?"qsq":kind==="l"?"qlq":"qcq")}</p>
- ${kind!=="s"?`<div id="pl"></div>`:`<button class="btn g" onclick="play(q.ans)">${t("playq")}</button>`}
+ ${kind!=="s"?`<div id="pl"></div>`:`<button class="btn g" onclick="play(q.sc)">${t("playq")}</button>`}
  ${opts.map(o=>`<button class="opt" data-i="${pool.indexOf(o)}" onclick="pick(this,${pool.indexOf(o)})">${mn(o)}</button>`).join("")}
  <button class="btn" id="nx" style="display:none" onclick="newQ('${kind}')">${score.t+1>=QTOT()?t("finish"):t("next")}</button></div>`;
  if(kind!=="s"){const sg=(clip.seg&&clip.seg[ans.en])||[0,0];mountPlayer($("pl"),clip.src,true,null,sg[1]||(/أذان|adhan/i.test(clip.t)?40:0),sg[0])}
- if(kind==="s")setTimeout(()=>play(ans),200);
+ if(kind==="s")setTimeout(()=>{if(q===cq&&$("qa"))play(cq.sc)},200);
 }
 function pick(b,i){
- if(q.done)return;q.done=true;score.t++;
+ if(q.done)return;q.done=true;score.t++;stAdd(q.ans,q.pool[i]);
  if(q.pool[i]===q.ans){score.r++;b.classList.add("ok")}else{b.classList.add("bad");
   document.querySelector('.opt[data-i="'+q.pool.indexOf(q.ans)+'"]').classList.add("ok")}
  $("nx").style.display="block";
@@ -1170,7 +1206,7 @@ function goBack(){
  else if(v==="home"||v==="lmenu"||v==="qmenu"||v==="set")S.view="splash";
  else if(v==="lessons")S.view="lmenu";
  else if(v==="lesson")S.view="lessons";
- else if(v==="qsel")S.view="qmenu";
+ else if(v==="qsel"||v==="prog")S.view="qmenu";
  else if(v==="quiz")S.view="qpick";else if(v==="qpick")S.view=S.pk&&S.pk.k!=="l"?"qsel":"qmenu";
  else if(v==="clip"){S.view="d";S.seg="listen"}
  else return false;
